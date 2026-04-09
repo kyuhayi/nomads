@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>노마드코리아 - 한국 디지털 노마드 도시 가이드</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+      background: #0f0f13;
+      color: #f0f0f0;
+      min-height: 100vh;
+    }
+
+    /* ── HEADER ── */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(15,15,19,0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid #222;
+      padding: 14px 32px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: 800;
+      color: #ff4b4b;
+      letter-spacing: -0.5px;
+      white-space: nowrap;
+    }
+    .logo span { color: #fff; }
+    .search-bar {
+      flex: 1;
+      max-width: 360px;
+      background: #1e1e26;
+      border: 1px solid #333;
+      border-radius: 8px;
+      padding: 8px 14px;
+      color: #fff;
+      font-size: 14px;
+      outline: none;
+    }
+    .search-bar::placeholder { color: #666; }
+    .header-right {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .btn-join {
+      background: #ff4b4b;
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      padding: 9px 20px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .btn-join:hover { background: #e03e3e; }
+
+    /* ── HERO ── */
+    .hero {
+      text-align: center;
+      padding: 72px 32px 56px;
+      background: linear-gradient(180deg, #1a1a24 0%, #0f0f13 100%);
+    }
+    .hero h1 {
+      font-size: 42px;
+      font-weight: 900;
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+    .hero h1 em { color: #ff4b4b; font-style: normal; }
+    .hero p {
+      font-size: 17px;
+      color: #999;
+      margin-bottom: 36px;
+    }
+    .hero-stats {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+    .hero-stat strong { display: block; font-size: 28px; font-weight: 800; color: #ff4b4b; }
+    .hero-stat span { font-size: 13px; color: #888; }
+
+    /* ── FILTERS ── */
+    .filters {
+      padding: 24px 32px 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .filter-label { font-size: 13px; color: #888; margin-right: 4px; }
+    .filter-btn {
+      background: #1e1e26;
+      border: 1px solid #333;
+      color: #ccc;
+      border-radius: 20px;
+      padding: 6px 16px;
+      font-size: 13px;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .filter-btn:hover, .filter-btn.active {
+      background: #ff4b4b;
+      border-color: #ff4b4b;
+      color: #fff;
+    }
+    .sort-select {
+      margin-left: auto;
+      background: #1e1e26;
+      border: 1px solid #333;
+      color: #ccc;
+      border-radius: 8px;
+      padding: 7px 12px;
+      font-size: 13px;
+      cursor: pointer;
+      outline: none;
+    }
+
+    /* ── GRID ── */
+    .grid-section {
+      padding: 28px 32px 60px;
+    }
+    .grid-section h2 {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    /* ── CARD ── */
+    .card {
+      background: #1a1a24;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid #252530;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+      position: relative;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+      border-color: #ff4b4b44;
+    }
+    .card-img {
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      display: block;
+      background: #252530;
+    }
+    .card-img-placeholder {
+      width: 100%;
+      height: 170px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 56px;
+    }
+    .card-rank {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(0,0,0,0.7);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 20px;
+      backdrop-filter: blur(4px);
+    }
+    .card-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: #ff4b4b;
+      color: #fff;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 20px;
+    }
+    .card-body { padding: 16px; }
+    .card-title {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 2px;
+    }
+    .card-region { font-size: 13px; color: #888; margin-bottom: 14px; }
+    .card-metrics {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .metric {
+      background: #252530;
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+    .metric-label { font-size: 10px; color: #888; margin-bottom: 3px; }
+    .metric-value { font-size: 15px; font-weight: 700; }
+    .metric-value.good { color: #4ade80; }
+    .metric-value.okay { color: #facc15; }
+    .metric-value.bad { color: #f87171; }
+    .card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 12px;
+      border-top: 1px solid #252530;
+    }
+    .score-bar-wrap { flex: 1; margin-right: 14px; }
+    .score-label { font-size: 11px; color: #888; margin-bottom: 4px; }
+    .score-bar {
+      height: 6px;
+      background: #252530;
+      border-radius: 3px;
+      overflow: hidden;
+    }
+    .score-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #ff4b4b, #ff8c4b);
+      border-radius: 3px;
+      transition: width 0.6s ease;
+    }
+    .score-num {
+      font-size: 22px;
+      font-weight: 900;
+      color: #ff4b4b;
+      white-space: nowrap;
+    }
+    .score-num span { font-size: 12px; color: #888; }
+
+    /* rating stars */
+    .stars { display: flex; gap: 3px; margin-bottom: 10px; }
+    .star { font-size: 16px; cursor: pointer; color: #444; transition: color 0.1s; }
+    .star.filled { color: #facc15; }
+    .star:hover { color: #facc15; }
+    .rating-count { font-size: 12px; color: #888; margin-left: 6px; }
+
+    /* ── MODAL ── */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.7);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal {
+      background: #1a1a24;
+      border-radius: 20px;
+      width: 100%;
+      max-width: 560px;
+      max-height: 90vh;
+      overflow-y: auto;
+      border: 1px solid #333;
+    }
+    .modal-header {
+      padding: 24px 24px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+    .modal-header h2 { font-size: 22px; font-weight: 800; }
+    .modal-close {
+      background: none;
+      border: none;
+      color: #888;
+      font-size: 24px;
+      cursor: pointer;
+      line-height: 1;
+    }
+    .modal-body { padding: 20px 24px 28px; }
+    .modal-section { margin-bottom: 22px; }
+    .modal-section h3 { font-size: 13px; color: #888; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .review-input {
+      width: 100%;
+      background: #252530;
+      border: 1px solid #333;
+      border-radius: 10px;
+      padding: 12px;
+      color: #fff;
+      font-size: 14px;
+      resize: none;
+      outline: none;
+      font-family: inherit;
+    }
+    .review-input::placeholder { color: #555; }
+    .tags-wrap { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tag-btn {
+      background: #252530;
+      border: 1px solid #333;
+      color: #ccc;
+      border-radius: 20px;
+      padding: 5px 14px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .tag-btn.selected { background: #ff4b4b22; border-color: #ff4b4b; color: #ff4b4b; }
+    .btn-submit {
+      width: 100%;
+      background: #ff4b4b;
+      color: #fff;
+      border: none;
+      border-radius: 10px;
+      padding: 13px;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+    .btn-submit:hover { background: #e03e3e; }
+
+    /* ── TOAST ── */
+    .toast {
+      position: fixed;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #4ade80;
+      color: #000;
+      font-weight: 700;
+      padding: 12px 28px;
+      border-radius: 100px;
+      font-size: 14px;
+      opacity: 0;
+      transition: all 0.3s;
+      z-index: 300;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* ── FOOTER ── */
+    footer {
+      text-align: center;
+      padding: 32px;
+      color: #555;
+      font-size: 13px;
+      border-top: 1px solid #1e1e26;
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 12px 16px; }
+      .hero { padding: 48px 16px 40px; }
+      .hero h1 { font-size: 28px; }
+      .filters, .grid-section { padding-left: 16px; padding-right: 16px; }
+      .grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+  <div class="logo">🇰🇷 노마드<span>코리아</span></div>
+  <input class="search-bar" type="text" placeholder="도시 검색..." id="searchInput" />
+  <div class="header-right">
+    <button class="btn-join" onclick="showToast('준비 중입니다 😊')">커뮤니티 가입 →</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>🇰🇷 한국에서 <em>노마드로</em> 살기 좋은 곳</h1>
+  <p>디지털 노마드들이 직접 평가한 한국 도시 랭킹 · 실제 데이터 기반</p>
+  <div class="hero-stats">
+    <div class="hero-stat"><strong>24</strong><span>등록 도시</span></div>
+    <div class="hero-stat"><strong>1,284</strong><span>누적 리뷰</span></div>
+    <div class="hero-stat"><strong>487</strong><span>현재 노마드</span></div>
+  </div>
+</section>
+
+<!-- FILTERS -->
+<div class="filters">
+  <span class="filter-label">지역</span>
+  <button class="filter-btn active" data-region="all">전체</button>
+  <button class="filter-btn" data-region="제주">제주</button>
+  <button class="filter-btn" data-region="경상">경상</button>
+  <button class="filter-btn" data-region="전라">전라</button>
+  <button class="filter-btn" data-region="충청">충청</button>
+  <button class="filter-btn" data-region="강원">강원</button>
+  <button class="filter-btn" data-region="수도권">수도권</button>
+  <select class="sort-select" id="sortSelect">
+    <option value="score">노마드 점수순</option>
+    <option value="cost">생활비 낮은순</option>
+    <option value="internet">인터넷 빠른순</option>
+    <option value="reviews">리뷰 많은순</option>
+  </select>
+</div>
+
+<!-- GRID -->
+<section class="grid-section">
+  <h2 id="gridLabel">전체 24개 도시</h2>
+  <div class="grid" id="cityGrid"></div>
+</section>
+
+<!-- REVIEW MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <div class="modal-header">
+      <div>
+        <div style="font-size:13px;color:#888;margin-bottom:4px">평가하기</div>
+        <h2 id="modalCityName"></h2>
+      </div>
+      <button class="modal-close" onclick="closeModal()">×</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-section">
+        <h3>종합 별점</h3>
+        <div class="stars" id="modalStars">
+          <span class="star" data-v="1">★</span>
+          <span class="star" data-v="2">★</span>
+          <span class="star" data-v="3">★</span>
+          <span class="star" data-v="4">★</span>
+          <span class="star" data-v="5">★</span>
+        </div>
+      </div>
+      <div class="modal-section">
+        <h3>장점 태그 (복수 선택)</h3>
+        <div class="tags-wrap">
+          <button class="tag-btn" data-tag="카페 많음">☕ 카페 많음</button>
+          <button class="tag-btn" data-tag="인터넷 빠름">⚡ 인터넷 빠름</button>
+          <button class="tag-btn" data-tag="물가 저렴">💰 물가 저렴</button>
+          <button class="tag-btn" data-tag="조용함">🌿 조용함</button>
+          <button class="tag-btn" data-tag="자연환경">🏔 자연환경</button>
+          <button class="tag-btn" data-tag="바다 근처">🌊 바다 근처</button>
+          <button class="tag-btn" data-tag="커뮤니티 활발">👥 커뮤니티 활발</button>
+          <button class="tag-btn" data-tag="맛집 많음">🍜 맛집 많음</button>
+          <button class="tag-btn" data-tag="교통 편리">🚌 교통 편리</button>
+          <button class="tag-btn" data-tag="코워킹 있음">🏢 코워킹 있음</button>
+        </div>
+      </div>
+      <div class="modal-section">
+        <h3>한줄 리뷰</h3>
+        <textarea class="review-input" id="reviewText" rows="3" placeholder="이 도시에서 노마드로 지낸 경험을 짧게 남겨주세요"></textarea>
+      </div>
+      <div class="modal-section">
+        <h3>체류 기간</h3>
+        <div class="tags-wrap" id="stayTags">
+          <button class="tag-btn" data-stay="단기 (1~2주)">단기 (1~2주)</button>
+          <button class="tag-btn" data-stay="한달살이">한달살이</button>
+          <button class="tag-btn" data-stay="장기 (3개월+)">장기 (3개월+)</button>
+        </div>
+      </div>
+      <button class="btn-submit" onclick="submitReview()">평가 등록하기</button>
+    </div>
+  </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<!-- FOOTER -->
+<footer>
+  © 2026 노마드코리아 · 디지털 노마드가 만드는 한국 도시 가이드
+</footer>
+
+<script>
+  const cities = [
+    {
+      id: 1, name: "제주시", region: "제주", emoji: "🌊",
+      score: 92, cost: 148, internet: 210, cafes: 340,
+      temp: "18°C", reviews: 284, nomads: 92,
+      badge: "🔥 인기", tags: ["자연환경", "카페 많음", "바다 근처"],
+      desc: "국내 최고의 노마드 성지. 에메랄드 바다와 한라산이 공존하는 힐링 도시."
+    },
+    {
+      id: 2, name: "서울 성수동", region: "수도권", emoji: "🏙",
+      score: 90, cost: 210, internet: 920, cafes: 510,
+      temp: "14°C", reviews: 312, nomads: 145,
+      badge: "⚡ 인터넷 최강", tags: ["인터넷 빠름", "카페 많음", "코워킹 있음"],
+      desc: "스타트업과 크리에이터가 모이는 핫플. 국내 최고 속도 인터넷과 개성 있는 카페들."
+    },
+    {
+      id: 3, name: "부산 해운대", region: "경상", emoji: "🏖",
+      score: 88, cost: 165, internet: 480, cafes: 290,
+      temp: "17°C", reviews: 198, nomads: 78,
+      badge: null, tags: ["바다 근처", "맛집 많음", "교통 편리"],
+      desc: "바다를 보며 일하는 로망. 국제도시답게 영어 소통도 편리하다."
+    },
+    {
+      id: 4, name: "강릉", region: "강원", emoji: "🌲",
+      score: 86, cost: 120, internet: 300, cafes: 180,
+      temp: "16°C", reviews: 143, nomads: 41,
+      badge: "💰 가성비", tags: ["바다 근처", "조용함", "물가 저렴"],
+      desc: "커피 도시로 유명한 강릉. 바다 카페에서 일하는 최고의 경험."
+    },
+    {
+      id: 5, name: "전주", region: "전라", emoji: "🏯",
+      score: 84, cost: 105, internet: 270, cafes: 210,
+      temp: "15°C", reviews: 116, nomads: 33,
+      badge: "💰 최저 물가", tags: ["물가 저렴", "맛집 많음", "조용함"],
+      desc: "한옥마을과 맛집의 도시. 국내에서 가장 저렴한 생활비로 여유롭게."
+    },
+    {
+      id: 6, name: "서귀포", region: "제주", emoji: "🌺",
+      score: 83, cost: 135, internet: 190, cafes: 220,
+      temp: "20°C", reviews: 97, nomads: 55,
+      badge: null, tags: ["자연환경", "조용함", "바다 근처"],
+      desc: "제주 남쪽의 따뜻한 도시. 겨울에도 따뜻해 장기 체류에 최적."
+    },
+    {
+      id: 7, name: "춘천", region: "강원", emoji: "🦆",
+      score: 81, cost: 110, internet: 260, cafes: 140,
+      temp: "13°C", reviews: 72, nomads: 28,
+      badge: null, tags: ["조용함", "자연환경", "물가 저렴"],
+      desc: "호수와 산으로 둘러싸인 낭만 도시. 서울에서 ITX로 1시간 거리."
+    },
+    {
+      id: 8, name: "대구", region: "경상", emoji: "🌆",
+      score: 80, cost: 125, internet: 420, cafes: 260,
+      temp: "16°C", reviews: 88, nomads: 36,
+      badge: null, tags: ["카페 많음", "인터넷 빠름", "물가 저렴"],
+      desc: "카페 밀도 전국 1위. 저렴한 물가에 빠른 인터넷이 강점."
+    },
+    {
+      id: 9, name: "인천 송도", region: "수도권", emoji: "🌃",
+      score: 79, cost: 180, internet: 680, cafes: 190,
+      temp: "13°C", reviews: 64, nomads: 47,
+      badge: null, tags: ["인터넷 빠름", "코워킹 있음", "교통 편리"],
+      desc: "계획도시의 깔끔함. 인천공항과 가까워 잦은 해외 이동에 유리."
+    },
+    {
+      id: 10, name: "광주", region: "전라", emoji: "🎨",
+      score: 78, cost: 115, internet: 350, cafes: 200,
+      temp: "15°C", reviews: 58, nomads: 24,
+      badge: null, tags: ["물가 저렴", "맛집 많음", "카페 많음"],
+      desc: "예술과 문화의 도시. 저렴한 물가와 풍부한 먹거리가 매력."
+    },
+    {
+      id: 11, name: "속초", region: "강원", emoji: "⛰",
+      score: 77, cost: 118, internet: 240, cafes: 120,
+      temp: "15°C", reviews: 51, nomads: 19,
+      badge: null, tags: ["바다 근처", "자연환경", "조용함"],
+      desc: "설악산과 동해 바다가 함께하는 도시. 조용한 집중 환경."
+    },
+    {
+      id: 12, name: "여수", region: "전라", emoji: "🌅",
+      score: 76, cost: 122, internet: 220, cafes: 150,
+      temp: "17°C", reviews: 63, nomads: 21,
+      badge: null, tags: ["바다 근처", "자연환경", "맛집 많음"],
+      desc: "밤바다로 유명한 항구도시. 드라마틱한 해안 뷰에서 일할 수 있는 곳."
+    },
+    {
+      id: 13, name: "수원", region: "수도권", emoji: "🏰",
+      score: 75, cost: 155, internet: 580, cafes: 230,
+      temp: "13°C", reviews: 44, nomads: 31,
+      badge: null, tags: ["인터넷 빠름", "교통 편리", "카페 많음"],
+      desc: "서울 30분 거리에 서울보다 저렴한 주거비. 화성행궁 근처 카페들."
+    },
+    {
+      id: 14, name: "청주", region: "충청", emoji: "🌾",
+      score: 74, cost: 108, internet: 310, cafes: 170,
+      temp: "14°C", reviews: 38, nomads: 16,
+      badge: null, tags: ["물가 저렴", "조용함", "교통 편리"],
+      desc: "충북의 중심도시. KTX 청주공항으로 이동이 편리하고 생활비 저렴."
+    },
+    {
+      id: 15, name: "통영", region: "경상", emoji: "🎵",
+      score: 73, cost: 112, internet: 200, cafes: 110,
+      temp: "17°C", reviews: 41, nomads: 14,
+      badge: null, tags: ["바다 근처", "자연환경", "조용함"],
+      desc: "한국의 나폴리. 다도해 풍경 속에서 느리게 일하기 좋은 곳."
+    },
+    {
+      id: 16, name: "포항", region: "경상", emoji: "🌊",
+      score: 72, cost: 116, internet: 280, cafes: 130,
+      temp: "16°C", reviews: 29, nomads: 12,
+      badge: null, tags: ["바다 근처", "물가 저렴", "조용함"],
+      desc: "호미곶 일출이 유명한 동해 도시. 카페 분위기 좋고 렌트비 저렴."
+    },
+    {
+      id: 17, name: "대전", region: "충청", emoji: "🔬",
+      score: 72, cost: 128, internet: 390, cafes: 195,
+      temp: "14°C", reviews: 47, nomads: 22,
+      badge: null, tags: ["인터넷 빠름", "카페 많음", "교통 편리"],
+      desc: "KTX 교통 요충지. 대덕연구단지 영향으로 IT 인프라가 탄탄."
+    },
+    {
+      id: 18, name: "경주", region: "경상", emoji: "🏛",
+      score: 71, cost: 109, internet: 190, cafes: 140,
+      temp: "16°C", reviews: 36, nomads: 15,
+      badge: null, tags: ["조용함", "자연환경", "물가 저렴"],
+      desc: "천년의 역사가 살아있는 도시. 걸어서 닿는 유적지와 고즈넉한 카페."
+    },
+    {
+      id: 19, name: "목포", region: "전라", emoji: "🦀",
+      score: 70, cost: 98, internet: 180, cafes: 105,
+      temp: "16°C", reviews: 22, nomads: 9,
+      badge: "💸 최저비용", tags: ["물가 저렴", "맛집 많음", "바다 근처"],
+      desc: "전국 최저 물가 수준. 서남해안 섬 여행의 거점으로도 완벽."
+    },
+    {
+      id: 20, name: "제천", region: "충청", emoji: "🏞",
+      score: 69, cost: 95, internet: 170, cafes: 80,
+      temp: "12°C", reviews: 18, nomads: 7,
+      badge: null, tags: ["자연환경", "조용함", "물가 저렴"],
+      desc: "의림지와 청풍호 주변의 한적한 소도시. 자연 속 완전한 집중."
+    },
+    {
+      id: 21, name: "군산", region: "전라", emoji: "🚢",
+      score: 68, cost: 100, internet: 175, cafes: 95,
+      temp: "14°C", reviews: 21, nomads: 8,
+      badge: null, tags: ["물가 저렴", "조용함", "맛집 많음"],
+      desc: "근대 역사 거리와 짬뽕 맛집의 도시. 조용한 분위기에 저렴한 물가."
+    },
+    {
+      id: 22, name: "안동", region: "경상", emoji: "🎎",
+      score: 67, cost: 102, internet: 165, cafes: 88,
+      temp: "13°C", reviews: 15, nomads: 6,
+      badge: null, tags: ["조용함", "자연환경", "물가 저렴"],
+      desc: "하회마을과 전통문화의 도시. 한적하게 집중하고 싶은 노마드에게."
+    },
+    {
+      id: 23, name: "울산", region: "경상", emoji: "🐋",
+      score: 66, cost: 135, internet: 320, cafes: 155,
+      temp: "15°C", reviews: 27, nomads: 11,
+      badge: null, tags: ["인터넷 빠름", "교통 편리", "자연환경"],
+      desc: "태화강 국가정원과 간절곶이 있는 도시. 산업도시답게 인프라 탄탄."
+    },
+    {
+      id: 24, name: "춘천 소양강", region: "강원", emoji: "🛶",
+      score: 65, cost: 106, internet: 245, cafes: 112,
+      temp: "12°C", reviews: 19, nomads: 8,
+      badge: null, tags: ["조용함", "자연환경", "물가 저렴"],
+      desc: "소양강 댐과 호수 전망. ITX 기차로 서울 접근 가능한 힐링 거점."
+    },
+  ];
+
+  let currentRegion = "all";
+  let currentSort = "score";
+  let currentRating = 0;
+  let selectedCity = null;
+  let selectedTags = new Set();
+  let selectedStay = null;
+
+  // ── RENDER ──
+  function getMetricClass(label, value) {
+    if (label === "월 생활비") return value <= 120 ? "good" : value <= 180 ? "okay" : "bad";
+    if (label === "인터넷") return value >= 400 ? "good" : value >= 200 ? "okay" : "bad";
+    return "good";
+  }
+
+  function renderStars(rating, count) {
+    let html = '<div class="stars">';
+    for (let i = 1; i <= 5; i++) {
+      html += `<span class="star ${i <= Math.round(rating) ? 'filled' : ''}">★</span>`;
+    }
+    html += `<span class="rating-count">${rating.toFixed(1)} (${count})</span></div>`;
+    return html;
+  }
+
+  function renderCards(list) {
+    const grid = document.getElementById("cityGrid");
+    const label = document.getElementById("gridLabel");
+    label.textContent = `${currentRegion === "all" ? "전체" : currentRegion} ${list.length}개 도시`;
+
+    if (list.length === 0) {
+      grid.innerHTML = `<div style="color:#666;padding:40px;grid-column:1/-1;text-align:center">검색 결과가 없습니다</div>`;
+      return;
+    }
+
+    grid.innerHTML = list.map((c, idx) => `
+      <div class="card" onclick="openModal(${c.id})">
+        <div class="card-img-placeholder" style="background: ${getGradient(idx)}">${c.emoji}</div>
+        <span class="card-rank">${String(idx+1).padStart(2,"0")}</span>
+        ${c.badge ? `<span class="card-badge">${c.badge}</span>` : ""}
+        <div class="card-body">
+          <div class="card-title">${c.name}</div>
+          <div class="card-region">📍 ${c.region} · ${c.temp} · 노마드 ${c.nomads}명</div>
+          ${renderStars(c.score / 20, c.reviews)}
+          <div class="card-metrics">
+            <div class="metric">
+              <div class="metric-label">월 생활비</div>
+              <div class="metric-value ${getMetricClass('월 생활비', c.cost)}">₩${c.cost}만</div>
+            </div>
+            <div class="metric">
+              <div class="metric-label">인터넷 속도</div>
+              <div class="metric-value ${getMetricClass('인터넷', c.internet)}">${c.internet} Mbps</div>
+            </div>
+            <div class="metric">
+              <div class="metric-label">작업 카페</div>
+              <div class="metric-value good">${c.cafes}개+</div>
+            </div>
+            <div class="metric">
+              <div class="metric-label">리뷰</div>
+              <div class="metric-value good">${c.reviews}개</div>
+            </div>
+          </div>
+          <div class="card-footer">
+            <div class="score-bar-wrap">
+              <div class="score-label">노마드 점수</div>
+              <div class="score-bar"><div class="score-fill" style="width:${c.score}%"></div></div>
+            </div>
+            <div class="score-num">${c.score}<span>/100</span></div>
+          </div>
+        </div>
+      </div>
+    `).join("");
+  }
+
+  function getGradient(i) {
+    const gradients = [
+      "linear-gradient(135deg,#1a3a5c,#0d6e8a)",
+      "linear-gradient(135deg,#2d1b4e,#8b3fa8)",
+      "linear-gradient(135deg,#1a4a2e,#2ea864)",
+      "linear-gradient(135deg,#4a2800,#c06800)",
+      "linear-gradient(135deg,#1a1a4a,#3a3aaa)",
+      "linear-gradient(135deg,#3a1a1a,#aa3a3a)",
+      "linear-gradient(135deg,#1a3a2a,#3aaa6a)",
+      "linear-gradient(135deg,#2a2a1a,#8a8a2a)",
+    ];
+    return gradients[i % gradients.length];
+  }
+
+  function getFiltered() {
+    let list = [...cities];
+    const q = document.getElementById("searchInput").value.trim().toLowerCase();
+    if (q) list = list.filter(c => c.name.toLowerCase().includes(q) || c.region.toLowerCase().includes(q));
+    if (currentRegion !== "all") list = list.filter(c => c.region === currentRegion);
+    if (currentSort === "score") list.sort((a,b) => b.score - a.score);
+    else if (currentSort === "cost") list.sort((a,b) => a.cost - b.cost);
+    else if (currentSort === "internet") list.sort((a,b) => b.internet - a.internet);
+    else if (currentSort === "reviews") list.sort((a,b) => b.reviews - a.reviews);
+    return list;
+  }
+
+  function refresh() { renderCards(getFiltered()); }
+
+  // ── FILTERS ──
+  document.querySelectorAll(".filter-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      currentRegion = btn.dataset.region;
+      refresh();
+    });
+  });
+  document.getElementById("sortSelect").addEventListener("change", e => {
+    currentSort = e.target.value;
+    refresh();
+  });
+  document.getElementById("searchInput").addEventListener("input", refresh);
+
+  // ── MODAL ──
+  function openModal(id) {
+    selectedCity = cities.find(c => c.id === id);
+    document.getElementById("modalCityName").textContent = selectedCity.name;
+    currentRating = 0;
+    selectedTags = new Set();
+    selectedStay = null;
+    document.getElementById("reviewText").value = "";
+    updateModalStars(0);
+    document.querySelectorAll(".tag-btn").forEach(b => b.classList.remove("selected"));
+    document.getElementById("modalOverlay").classList.add("open");
+  }
+  function closeModal() {
+    document.getElementById("modalOverlay").classList.remove("open");
+  }
+  document.getElementById("modalOverlay").addEventListener("click", e => {
+    if (e.target === e.currentTarget) closeModal();
+  });
+
+  // Stars
+  function updateModalStars(val) {
+    document.querySelectorAll("#modalStars .star").forEach(s => {
+      s.classList.toggle("filled", parseInt(s.dataset.v) <= val);
+    });
+  }
+  document.querySelectorAll("#modalStars .star").forEach(s => {
+    s.addEventListener("click", () => {
+      currentRating = parseInt(s.dataset.v);
+      updateModalStars(currentRating);
+    });
+    s.addEventListener("mouseover", () => updateModalStars(parseInt(s.dataset.v)));
+    s.addEventListener("mouseout", () => updateModalStars(currentRating));
+  });
+
+  // Tags
+  document.querySelectorAll(".tag-btn[data-tag]").forEach(b => {
+    b.addEventListener("click", () => {
+      b.classList.toggle("selected");
+      if (b.classList.contains("selected")) selectedTags.add(b.dataset.tag);
+      else selectedTags.delete(b.dataset.tag);
+    });
+  });
+  document.querySelectorAll(".tag-btn[data-stay]").forEach(b => {
+    b.addEventListener("click", () => {
+      document.querySelectorAll(".tag-btn[data-stay]").forEach(x => x.classList.remove("selected"));
+      b.classList.add("selected");
+      selectedStay = b.dataset.stay;
+    });
+  });
+
+  // Submit
+  function submitReview() {
+    if (!currentRating) { showToast("별점을 선택해주세요 ⭐"); return; }
+    closeModal();
+    showToast(`${selectedCity.name} 평가가 등록됐어요! 감사합니다 🙌`);
+  }
+
+  // Toast
+  function showToast(msg) {
+    const t = document.getElementById("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    setTimeout(() => t.classList.remove("show"), 2800);
+  }
+
+  // ── INIT ──
+  refresh();
+</script>
+</body>
+</html>

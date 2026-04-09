@@ -1,0 +1,9 @@
+[      61ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://cloudflarestream.com/cdn-cgi/beacon/media?m=eyJ0ciI6eyJyIjoyLCJsIjowLCJ0Ijo4Mzk1LCJkIjowLCJzeiI6MCwidiI6ImVkODNlYzAwMTIzMzA3MTFlYTc4M2ZhYmQ0N2VmZGZmIiwidnAiOjEsInB2IjowLCJwaCI6MCwidmVycyI6ImJmYjFkNmIiLCJpIjoiYTFmMGVjOGQyOGM2NDc4MGExNDQwZGEzMzU3YWUzY2YiLCJpbnQiOnsidHdxYiI6MCwidHdxciI6MH0sInNlcSI6MTB9LCJiZXYiOltdLCJxZXYiOltdLCJzZXYiOltdLCJsIjowLCJiIjoxNCwidCI6MzgzOTcsImQiOjAsInN6IjowLCJ2IjoiZWQ4M2VjMDAxMjMzMDcxMWVhNzgzZmFiZDQ3ZWZkZmYiLCJpIjoiYTFmMGVjOGQyOGM2NDc4MGExNDQwZGEzMzU3YWUzY2YiLCJjYnIiOjAsImNyIjowLCJ2cCI6MSwidmVycyI6ImJmYjFkNmIiLCJyIjoyLCJyZXFfaWQiOiI1ZmM1YWZkMS00M2FjLTQ4YWUtYmU2NS0zYTBjMTA3MTBhMmYiLCJfdHMiOiIxNzc1NzYyODIzNzc5In0%3D&cs=VGhlIENsb3VkZmxhcmUgU3RyZWFtIHRlYW0gaXMgaGlyaW5nISBFbWFpbCByZW5hbkBjbG91ZGZsYXJlLmNvbQ%3D%3D&req_id=5fc5afd1-43ac-48ae-be65-3a0c10710a2f&_ts=1775762823779&l=0&b=14&t=38397&d=0&sz=0&v=ed83ec0012330711ea783fabd47efdff&i=a1f0ec8d28c64780a1440da3357ae3cf&cbr=0&cr=0&vp=1&vers=bfb1d6b&r=2&_a=10091109:0
+[     288ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://logo.clearbit.com/http://grab.com?s=512:0
+[     349ms] [LOG] visit_count from cookie=5 @ https://nomads.com/global.js?1772920352:241
+[     356ms] [LOG] [] @ https://nomads.com/index.js?1770080070:2918
+[     385ms] [WARNING] reCAPTCHA couldn't find user-provided function: recaptchaCallback @ https://www.gstatic.com/recaptcha/releases/kUYUkUlSyqkjTSMaN2w3RaOh/recaptcha__en.js:323
+[     478ms] [LOG] loadPlaceTripsOverTimeChart @ https://nomads.com/bangkok:700
+[     487ms] [LOG] visit_count synced from/to server=4 @ https://nomads.com/global.js?1772920352:259
+[     487ms] [LOG] incremented now +1 =4 @ https://nomads.com/global.js?1772920352:260
+[     490ms] [LOG] loadPlaceTripsByNationalityChart @ https://nomads.com/bangkok:700

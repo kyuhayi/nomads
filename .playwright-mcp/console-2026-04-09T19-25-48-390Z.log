@@ -1,0 +1,15 @@
+[     560ms] [WARNING] reCAPTCHA couldn't find user-provided function: recaptchaCallback @ https://www.gstatic.com/recaptcha/releases/kUYUkUlSyqkjTSMaN2w3RaOh/recaptcha__en.js:323
+[     565ms] [LOG] visit_count from cookie=2 @ https://nomads.com/global.js?1772920352:241
+[     574ms] [LOG] updateActiveFiltersBox @ https://nomads.com/index.js?1770080070:5327
+[     574ms] [LOG] updateSlug called from updateItemsToMatchFilter https://nomads.com/  {view: grid, filters: Object, sort: nomad_score, chart_x: 0, chart_y: 0} @ https://nomads.com/index.js?1770080070:5789
+[     576ms] [LOG] changeUrl 2   Nomads.com - Best Places to Live for Digital Nomads (formerly Nomad List) @ https://nomads.com/global.js?1772920352:6302
+[     584ms] [LOG] [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://nomads.com/index.js?1770080070:2918
+[     680ms] [LOG] visit_count synced from/to server=2 @ https://nomads.com/global.js?1772920352:259
+[     680ms] [LOG] incremented now +1 =2 @ https://nomads.com/global.js?1772920352:260
+[     684ms] [LOG] updateItemsToMatchFilter 1 @ https://nomads.com/global.js?1772920352:2709
+[     685ms] [LOG] updateActiveFiltersBox @ https://nomads.com/index.js?1770080070:5327
+[     686ms] [LOG] updateSlug called from updateItemsToMatchFilter   {view: grid, filters: Object, sort: nomad_score, chart_x: 0, chart_y: 0} @ https://nomads.com/index.js?1770080070:5789
+[     687ms] [LOG] changeUrl 2 search/beijing   Search @ https://nomads.com/global.js?1772920352:6302
+[     689ms] [LOG] updateActiveFiltersBox @ https://nomads.com/index.js?1770080070:5327
+[     690ms] [LOG] updateSlug called from updateItemsToMatchFilter /search/beijing search/beijing {view: grid, filters: Object, sort: nomad_score, chart_x: 0, chart_y: 0} @ https://nomads.com/index.js?1770080070:5789
+[     691ms] [LOG] changeUrl 2 search/beijing   Search @ https://nomads.com/global.js?1772920352:6302

@@ -1,0 +1,319 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - img [ref=e5]
+    - textbox "Search:" [ref=e11]:
+      - /placeholder: Search
+    - link "Join Nomads.com →" [ref=e13] [cursor=pointer]:
+      - /url: /?join=nomads
+  - generic [ref=e15]:
+    - link "Close modal":
+      - /url: /
+    - link "Go back" [ref=e16] [cursor=pointer]:
+      - /url: /
+      - img "Go back" [ref=e17]
+    - generic [ref=e18]:
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - text: 5/5
+          - generic [ref=e21]: 4,289 reviews
+          - generic [ref=e22]:
+            - link "Photo" [ref=e23] [cursor=pointer]:
+              - /url: https://unsplash.com/photos/cars-parked-on-side-of-the-road-near-buildings-during-daytime-uDDGsbYdk3k
+            - text: by
+            - link "Miltiadis Fragkidis" [ref=e24] [cursor=pointer]:
+              - /url: https://unsplash.com/@_miltiadis_
+            - text: via
+            - link "Unsplash" [ref=e25] [cursor=pointer]:
+              - /url: http://unsplash.com
+        - link "Join the community in Bangkok" [ref=e27] [cursor=pointer]:
+          - /url: "javascript:"
+        - img "Background image of Bangkok" [ref=e28]
+        - generic [ref=e30]:
+          - heading "Bangkok" [level=1] [ref=e31]
+          - heading "Thailand" [level=2] [ref=e32]:
+            - link "Thailand" [ref=e33] [cursor=pointer]:
+              - /url: /thailand
+        - navigation [ref=e34]:
+          - link "Cost of Living" [ref=e36] [cursor=pointer]:
+            - /url: https://nomads.com/cost-of-living
+          - text: »
+          - link "Asia" [ref=e38] [cursor=pointer]:
+            - /url: https://nomads.com/	asia
+          - text: »
+          - link "Thailand" [ref=e40] [cursor=pointer]:
+            - /url: https://nomads.com	/thailand
+          - text: »
+          - link "Bangkok" [ref=e42] [cursor=pointer]:
+            - /url: https://nomads.com/cost-of-living/in/bangkok
+      - generic [ref=e43]:
+        - img [ref=e45] [cursor=pointer]
+        - generic [ref=e47]:
+          - heading "Scores" [level=2] [ref=e48] [cursor=pointer]:
+            - link "Scores" [ref=e49]:
+              - /url: /ranking/bangkok
+          - heading "Digital Nomad Guide" [level=2] [ref=e50] [cursor=pointer]:
+            - link "Digital Nomad Guide" [ref=e51]:
+              - /url: /digital-nomad-guide/bangkok
+          - heading "Pros and Cons" [level=2] [ref=e52] [cursor=pointer]:
+            - link "Pros and Cons" [ref=e53]:
+              - /url: /pros-cons/bangkok
+          - heading "Reviews" [level=2] [ref=e54] [cursor=pointer]:
+            - link "Reviews" [ref=e55]:
+              - /url: /reviews/bangkok
+          - heading "Cost of Living" [level=2] [ref=e56] [cursor=pointer]:
+            - link "Cost of Living" [ref=e57]:
+              - /url: /cost-of-living/in/bangkok
+          - heading "People" [level=2] [ref=e58] [cursor=pointer]:
+            - link "People" [ref=e59]:
+              - /url: /people/bangkok
+          - heading "Chat" [level=2] [ref=e60] [cursor=pointer]:
+            - link "Chat" [ref=e61]:
+              - /url: /chat/thailand?embed=true
+          - heading "Photos" [level=2] [ref=e62] [cursor=pointer]:
+            - link "Photos" [ref=e63]:
+              - /url: /photos/bangkok
+          - heading "Weather" [level=2] [ref=e64] [cursor=pointer]:
+            - link "Weather" [ref=e65]:
+              - /url: /weather/bangkok
+          - heading "Trends" [level=2] [ref=e66] [cursor=pointer]:
+            - link "Trends" [ref=e67]:
+              - /url: /trends/bangkok
+          - heading "Demographics" [level=2] [ref=e68] [cursor=pointer]:
+            - link "Demographics" [ref=e69]:
+              - /url: /demographics/bangkok
+          - heading "Neighborhoods" [level=2] [ref=e70] [cursor=pointer]:
+            - link "Neighborhoods" [ref=e71]:
+              - /url: /neighborhoods/bangkok
+          - heading "Coworking" [level=2] [ref=e72] [cursor=pointer]:
+            - link "Coworking" [ref=e73]:
+              - /url: https://placestowork.net/bangkok
+          - heading "Video" [level=2] [ref=e74] [cursor=pointer]:
+            - link "Video" [ref=e75]:
+              - /url: /video/bangkok
+          - heading "Remote jobs" [level=2] [ref=e76] [cursor=pointer]:
+            - link "Remote jobs" [ref=e77]:
+              - /url: https://remoteok.com
+          - heading "Near" [level=2] [ref=e78] [cursor=pointer]:
+            - link "Near" [ref=e79]:
+              - /url: /near/bangkok
+          - heading "Next" [level=2] [ref=e80] [cursor=pointer]:
+            - link "Next" [ref=e81]:
+              - /url: /next/bangkok
+          - heading "Similar" [level=2] [ref=e82] [cursor=pointer]:
+            - link "Similar" [ref=e83]:
+              - /url: /similar/bangkok
+        - generic [ref=e86]:
+          - link:
+            - /url: https://www.google.com/maps/@13.7566968,100.5019493,13z
+            - img [ref=e87] [cursor=pointer]
+          - table [ref=e88]:
+            - rowgroup [ref=e89]:
+              - 'row "🎒 Nomad Score™ 5/5 (Rank #1) 4289 reviews" [ref=e90]':
+                - cell "🎒 Nomad Score™" [ref=e91]
+                - 'cell "5/5 (Rank #1) 4289 reviews" [ref=e92]':
+                  - generic [ref=e94]: "5/5 (Rank #1)"
+                  - generic [ref=e95]: 4289 reviews
+              - row "❤️ Liked by members 👍55 liked it 👎24 disliked it" [ref=e96]:
+                - cell "❤️ Liked by members" [ref=e97]
+                - cell "👍55 liked it 👎24 disliked it" [ref=e98]:
+                  - generic [ref=e100]: 👍55 liked it 👎24 disliked it
+              - row "👍 Quality of life score Good" [ref=e101]:
+                - cell "👍 Quality of life score" [ref=e102]
+                - cell "Good" [ref=e103]:
+                  - generic "4 / 5" [ref=e104]:
+                    - generic [ref=e105]: Good
+              - row "👶 Family score Okay" [ref=e106]:
+                - cell "👶 Family score" [ref=e107]
+                - cell "Okay" [ref=e108]:
+                  - generic "3 / 5" [ref=e109]:
+                    - generic [ref=e110]: Okay
+              - row "🎒 Community score Great" [ref=e111]:
+                - cell "🎒 Community score" [ref=e112]
+                - cell "Great" [ref=e113]:
+                  - generic "5 / 5" [ref=e114]:
+                    - generic [ref=e115]: Great
+              - row "🤯 Overcrowding score 1% is nomad here" [ref=e116]:
+                - cell "🤯 Overcrowding score" [ref=e117]
+                - cell "1% is nomad here" [ref=e118]:
+                  - generic [ref=e120]: 1% is nomad here
+              - 'row "💵 Cost 😙 Affordable: $1,576 / mo" [ref=e121]':
+                - cell "💵 Cost" [ref=e122]
+                - 'cell "😙 Affordable: $1,576 / mo" [ref=e123]':
+                  - generic [ref=e125]: "😙 Affordable: $1,576 / mo"
+              - 'row "📡 Internet 😡 Slow: 24 Mbps (avg)" [ref=e126]':
+                - cell "📡 Internet" [ref=e127]
+                - 'cell "😡 Slow: 24 Mbps (avg)" [ref=e128]':
+                  - generic [ref=e130]: "😡 Slow: 24 Mbps (avg)"
+              - row "😝 Fun Good" [ref=e131]:
+                - cell "😝 Fun" [ref=e132]
+                - cell "Good" [ref=e133]:
+                  - generic "4 / 5" [ref=e134]:
+                    - generic [ref=e135]: Good
+              - 'row "⛅️ Temperature (now) 🥵 Too hot: 34°C (feels 46°C )" [ref=e136]':
+                - cell "⛅️ Temperature (now)" [ref=e137]
+                - 'cell "🥵 Too hot: 34°C (feels 46°C )" [ref=e138]':
+                  - generic [ref=e140]:
+                    - text: "🥵 Too hot:"
+                    - generic [ref=e141]: 34°C
+                    - text: (feels
+                    - generic [ref=e142]: 46°C
+                    - text: )
+              - 'row "💦 Humidity (now) 😊 Comfy: 70%" [ref=e143]':
+                - cell "💦 Humidity (now)" [ref=e144]
+                - 'cell "😊 Comfy: 70%" [ref=e145]':
+                  - generic [ref=e147]: "😊 Comfy: 70%"
+              - 'row "❄️ % of buildings with AC 😍 Very high: 90%" [ref=e148]':
+                - cell "❄️ % of buildings with AC" [ref=e149]
+                - 'cell "😍 Very high: 90%" [ref=e150]':
+                  - generic [ref=e152]: "😍 Very high: 90%"
+              - 'row "💨 Air quality (now) 😐 Moderate: 90 US AQI" [ref=e153]':
+                - cell "💨 Air quality (now)" [ref=e154]
+                - 'cell "😐 Moderate: 90 US AQI" [ref=e155]':
+                  - generic [ref=e157]: "😐 Moderate: 90 US AQI"
+              - 'row "💨 Air quality (annual) 🌱 Good: 55 US AQI" [ref=e158]':
+                - cell "💨 Air quality (annual)" [ref=e159]
+                - 'cell "🌱 Good: 55 US AQI" [ref=e160]':
+                  - generic [ref=e162]: "🌱 Good: 55 US AQI"
+              - row "👌 Safety Good" [ref=e163]:
+                - cell "👌 Safety" [ref=e164]
+                - cell "Good" [ref=e165]:
+                  - generic [ref=e167]: Good
+              - row "👩 Safe for women Good" [ref=e168]:
+                - cell "👩 Safe for women" [ref=e169]
+                - cell "Good" [ref=e170]:
+                  - generic "4 / 5" [ref=e171]:
+                    - generic [ref=e172]: Good
+              - row "🌈 Safe for LGBTQ+ Great" [ref=e173]:
+                - cell "🌈 Safe for LGBTQ+" [ref=e174]
+                - cell "Great" [ref=e175]:
+                  - generic "5 / 5" [ref=e176]:
+                    - generic [ref=e177]: Great
+              - row "🤮 Food safety* Good" [ref=e178]:
+                - cell "🤮 Food safety*" [ref=e179]
+                - cell "Good" [ref=e180]:
+                  - generic [ref=e182]: Good
+              - row "👮‍♀️ Lack of crime* Good" [ref=e183]:
+                - cell "👮‍♀️ Lack of crime*" [ref=e184]
+                - cell "Good" [ref=e185]:
+                  - generic [ref=e187]: Good
+              - row "🤝 Lack of racism* Bad" [ref=e188]:
+                - cell "🤝 Lack of racism*" [ref=e189]
+                - cell "Bad" [ref=e190]:
+                  - generic "2 / 5" [ref=e191]:
+                    - generic [ref=e192]: Bad
+              - row "🎓 Education level* Mediocre" [ref=e193]:
+                - cell "🎓 Education level*" [ref=e194]
+                - cell "Mediocre" [ref=e195]:
+                  - generic "3 / 5" [ref=e196]:
+                    - generic [ref=e197]: Mediocre
+              - row "⚡️ Power grid Great" [ref=e198]:
+                - cell "⚡️ Power grid" [ref=e199]
+                - cell "Great" [ref=e200]:
+                  - generic [ref=e202]: Great
+              - row "🌊 Vulnerability to climate change Okay" [ref=e203]:
+                - cell "🌊 Vulnerability to climate change" [ref=e204]
+                - cell "Okay" [ref=e205]:
+                  - generic [ref=e207]: Okay
+              - 'row "💰 Income level* Very low: $493 / mo" [ref=e208]':
+                - cell "💰 Income level*" [ref=e209]
+                - 'cell "Very low: $493 / mo" [ref=e210]':
+                  - generic [ref=e212]: "Very low: $493 / mo"
+              - row "🙊 English speaking* Bad" [ref=e213]:
+                - cell "🙊 English speaking*" [ref=e214]
+                - cell "Bad" [ref=e215]:
+                  - generic "1 / 5" [ref=e216]:
+                    - generic [ref=e217]: Bad
+              - 'row "😤 People density 🧘‍♀️ Low density: 5k ppl/km² (1 per 14x14m)" [ref=e218]':
+                - cell "😤 People density" [ref=e219]
+                - 'cell "🧘‍♀️ Low density: 5k ppl/km² (1 per 14x14m)" [ref=e220]':
+                  - generic [ref=e222]: "🧘‍♀️ Low density: 5k ppl/km² (1 per 14x14m)"
+              - row "🚶 Walkability Great" [ref=e223]:
+                - cell "🚶 Walkability" [ref=e224]
+                - cell "Great" [ref=e225]:
+                  - generic "5 / 5" [ref=e226]:
+                    - generic [ref=e227]: Great
+              - row "🚦 Traffic safety* Bad" [ref=e228]:
+                - cell "🚦 Traffic safety*" [ref=e229]
+                - cell "Bad" [ref=e230]:
+                  - generic "2 / 5" [ref=e231]:
+                    - generic [ref=e232]: Bad
+              - row "✈️ Airline scores* Great" [ref=e233]:
+                - cell "✈️ Airline scores*" [ref=e234]
+                - cell "Great" [ref=e235]:
+                  - generic "5 / 5" [ref=e236]:
+                    - generic [ref=e237]: Great
+              - row "🧳 Lost luggage* Great" [ref=e238]:
+                - cell "🧳 Lost luggage*" [ref=e239]
+                - cell "Great" [ref=e240]:
+                  - generic "5 / 5" [ref=e241]:
+                    - generic [ref=e242]: Great
+              - row "🏥 Hospitals Great" [ref=e243]:
+                - cell "🏥 Hospitals" [ref=e244]
+                - cell "Great" [ref=e245]:
+                  - generic "5 / 5" [ref=e246]:
+                    - generic [ref=e247]: Great
+              - row "😄 Happiness* Good" [ref=e248]:
+                - cell "😄 Happiness*" [ref=e249]
+                - cell "Good" [ref=e250]:
+                  - generic "4 / 5" [ref=e251]:
+                    - generic [ref=e252]: Good
+              - row "🍸 Nightlife Great" [ref=e253]:
+                - cell "🍸 Nightlife" [ref=e254]
+                - cell "Great" [ref=e255]:
+                  - generic "5 / 5" [ref=e256]:
+                    - generic [ref=e257]: Great
+              - row "📶 Free WiFi in city Great" [ref=e258]:
+                - cell "📶 Free WiFi in city" [ref=e259]
+                - cell "Great" [ref=e260]:
+                  - generic "5 / 5" [ref=e261]:
+                    - generic [ref=e262]: Great
+              - row "🖥 Places to work from Great" [ref=e263]:
+                - cell "🖥 Places to work from" [ref=e264]
+                - cell "Great" [ref=e265]:
+                  - generic "5 / 5" [ref=e266]:
+                    - generic [ref=e267]: Great
+              - row "❄️ A/C or heating Great" [ref=e268]:
+                - cell "❄️ A/C or heating" [ref=e269]
+                - cell "Great" [ref=e270]:
+                  - generic "5 / 5" [ref=e271]:
+                    - generic [ref=e272]: Great
+              - row "😁 Friendly to foreigners Great" [ref=e273]:
+                - cell "😁 Friendly to foreigners" [ref=e274]
+                - cell "Great" [ref=e275]:
+                  - generic "5 / 5" [ref=e276]:
+                    - generic [ref=e277]: Great
+              - row "🗯 Freedom of speech* Okay" [ref=e278]:
+                - cell "🗯 Freedom of speech*" [ref=e279]
+                - cell "Okay" [ref=e280]:
+                  - generic "3 / 5" [ref=e281]:
+                    - generic [ref=e282]: Okay
+              - row "🎅 Startup Score Bad" [ref=e283]:
+                - cell "🎅 Startup Score" [ref=e284]
+                - cell "Bad" [ref=e285]:
+                  - generic "2 / 5" [ref=e286]:
+                    - generic [ref=e287]: Bad
+          - generic [ref=e288]: "* Values derived from national statistics, might differ from the city itself. Last updated: 2026-04-09T18:00:06+00:00"
+  - generic [ref=e289] [cursor=pointer]:
+    - generic [ref=e290]: USD ─ $
+    - generic [ref=e291]: °C
+    - generic [ref=e292]: Nomad cost
+  - text: Popular ✨ Popular ✨
+  - generic [ref=e293]:
+    - text: 🌍 Join a community of remote workers living around the world
+    - link "Join Nomads.com" [ref=e295] [cursor=pointer]:
+      - /url: /?join=nomads
+    - generic [ref=e296] [cursor=pointer]: ×
+  - generic: 31ms
+  - iframe [ref=e299]:
+    - generic [ref=f11e2]:
+      - generic [ref=f11e6]:
+        - text: "ERROR for site owner:"
+        - text: Invalid domain for site key
+      - generic [ref=f11e7]:
+        - generic [ref=f11e10]: reCAPTCHA
+        - generic [ref=f11e11]:
+          - link "Privacy" [ref=f11e12] [cursor=pointer]:
+            - /url: https://www.google.com/intl/en/policies/privacy/
+          - text: "-"
+          - link "Terms" [ref=f11e13] [cursor=pointer]:
+            - /url: https://www.google.com/intl/en/policies/terms/

@@ -1,0 +1,8 @@
+[     256ms] [LOG] visit_count from cookie=3 @ https://nomads.com/global.js?1772920352:241
+[     262ms] [LOG] [] @ https://nomads.com/index.js?1770080070:2918
+[     281ms] [WARNING] reCAPTCHA couldn't find user-provided function: recaptchaCallback @ https://www.gstatic.com/recaptcha/releases/kUYUkUlSyqkjTSMaN2w3RaOh/recaptcha__en.js:323
+[     326ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://logo.clearbit.com/http://grab.com?s=512:0
+[     436ms] [LOG] visit_count synced from/to server=2 @ https://nomads.com/global.js?1772920352:259
+[     436ms] [LOG] incremented now +1 =2 @ https://nomads.com/global.js?1772920352:260
+[     438ms] [LOG] loadPlaceTripsOverTimeChart @ https://nomads.com/bangkok:700
+[     647ms] [LOG] loadPlaceTripsByNationalityChart @ https://nomads.com/bangkok:700

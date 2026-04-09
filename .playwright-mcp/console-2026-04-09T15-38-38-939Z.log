@@ -1,0 +1,10 @@
+[    1450ms] [LOG] sa_event 1_landing_page_visit @ https://nomads.com/:847
+[    1455ms] [LOG] visit_count from cookie=NaN @ https://nomads.com/global.js?1772920352:241
+[    1465ms] [LOG] updateActiveFiltersBox @ https://nomads.com/index.js?1770080070:5327
+[    1465ms] [LOG] updateSlug called from updateItemsToMatchFilter   {view: grid, filters: Object, sort: nomad_score, chart_x: 0, chart_y: 0} @ https://nomads.com/index.js?1770080070:5789
+[    1468ms] [LOG] changeUrl 2   Nomads.com - Best Places to Live for Digital Nomads (formerly Nomad List) @ https://nomads.com/global.js?1772920352:6302
+[    1478ms] [LOG] [Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object, Object] @ https://nomads.com/index.js?1770080070:2918
+[    1479ms] [LOG] add background video @ https://nomads.com/:910
+[    1720ms] [WARNING] reCAPTCHA couldn't find user-provided function: recaptchaCallback @ https://www.gstatic.com/recaptcha/releases/kUYUkUlSyqkjTSMaN2w3RaOh/recaptcha__en.js:323
+[    1731ms] [LOG] visit_count synced from/to server=1 @ https://nomads.com/global.js?1772920352:259
+[    1731ms] [LOG] incremented now +1 =1 @ https://nomads.com/global.js?1772920352:260

@@ -1,0 +1,2877 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4] [cursor=pointer]:
+        - generic [ref=e5]:
+          - generic [ref=e6]: "#1 Nomad Community"
+          - generic [ref=e7]:
+            - img [ref=e8]
+            - img [ref=e9]
+            - img [ref=e10]
+            - img [ref=e11]
+            - img [ref=e12]
+          - generic [ref=e13]: Since 2014
+          - img [ref=e14]
+        - heading "🌍 Go nomad" [level=1] [ref=e15]
+        - heading "Join a global community of remote workers living and traveling around the world Nomads.com member Nomads.com member Nomads.com member Nomads.com member Nomads.com member Nomads.com member Nomads.com member Nomads.com member Nomads.com member Nomads.com member Nomads.com member 🍹 Attend 264 meetups/year in 100+ cities ❤️ Meet new people for dating and friends 🧪 Research destinations and find your best place to live and work 🌎 Keep track of your travels and record where you've been 💬 Join Nomads.com chat and find your community on the road" [level=3] [ref=e16]:
+          - generic [ref=e17]: Join a global community of remote workers living and traveling around the world
+          - generic [ref=e19]:
+            - img "Nomads.com member" [ref=e21]
+            - img "Nomads.com member" [ref=e23]
+            - img "Nomads.com member" [ref=e25]
+            - img "Nomads.com member" [ref=e27]
+            - img "Nomads.com member" [ref=e29]
+            - img "Nomads.com member" [ref=e31]
+            - img "Nomads.com member" [ref=e33]
+            - img "Nomads.com member" [ref=e35]
+            - img "Nomads.com member" [ref=e37]
+            - img "Nomads.com member" [ref=e39]
+            - img "Nomads.com member" [ref=e41]
+          - generic [ref=e42]:
+            - text: 🍹
+            - link "Attend 264 meetups/year" [ref=e43]:
+              - /url: "javascript:"
+            - text: in 100+ cities
+          - generic [ref=e44]:
+            - text: ❤️
+            - link "Meet new people" [ref=e45]:
+              - /url: "javascript:"
+            - text: for dating and friends
+          - generic [ref=e46]:
+            - text: 🧪
+            - link "Research destinations" [ref=e47]:
+              - /url: "javascript:"
+            - text: and find your best place to live and work
+          - generic [ref=e48]:
+            - text: 🌎
+            - link "Keep track of your travels" [ref=e49]:
+              - /url: "javascript:"
+            - text: and record where you've been
+          - generic [ref=e50]:
+            - text: 💬
+            - link "Join Nomads.com chat" [ref=e51]:
+              - /url: "javascript:"
+            - text: and find your community on the road
+      - generic [ref=e52]:
+        - generic [ref=e53] [cursor=pointer]:
+          - img "Explore the world" [ref=e54]
+          - img
+        - paragraph [ref=e55]:
+          - textbox "Type your email..." [ref=e56]
+        - generic [ref=e57] [cursor=pointer]: Join Nomads.com →
+        - paragraph [ref=e58]: If you already have an account, we'll log you in
+    - img [ref=e59]
+    - generic [ref=e61]:
+      - paragraph [ref=e62]: as seen on
+      - img "New York Times"
+      - img "Financial Times"
+      - img "BBC"
+      - img "CNN"
+      - img "USA Today"
+      - img "CNBC"
+      - img "Guardian"
+      - img "Politico"
+    - iframe [ref=e63]:
+      - iframe [ref=f40e2]:
+        
+  - generic:
+    - generic [ref=e64]:
+      - paragraph [ref=e65]: "\"Nomads.com ranks destinations that are accommodating to digital nomads, based on factors like cost of living, internet speed and weather\""
+      - img
+    - generic [ref=e66]:
+      - paragraph [ref=e67]: "\"The rankings of Nomads.com's cities are constantly in flux (all the data is refreshed in real-time based on user input)\""
+      - img
+    - generic [ref=e68]:
+      - paragraph [ref=e69]: "\"Nomads.com is a Kayak-like aggregator for potential work destinations, ranking internet, price, and safety"
+      - img
+  - generic [ref=e70]:
+    - generic [ref=e71]:
+      - img [ref=e73]
+      - generic [ref=e79]: Filters
+      - textbox "Search or filter..." [ref=e81]
+      - link "Join Nomads.com →" [ref=e82] [cursor=pointer]:
+        - /url: "#"
+      - combobox [ref=e84] [cursor=pointer]:
+        - option "Nomad Score"
+        - option "Nomad Score" [selected]
+        - option "Solomad score"
+        - option "Family score"
+        - option "Quality of life score"
+        - option "Your Score"
+        - option "Cost for nomad"
+        - option "Internet speed"
+        - option "Fun"
+        - option "Safety"
+        - option "Temperature (now)"
+        - option "Temperature (feels like, now)"
+        - option "Temperature (annual avg)"
+        - option "Air quality (now)"
+        - option "Air quality (annual avg)"
+        - option "AC prevalence %"
+        - option "Humidity (now)"
+        - option "Members rating"
+        - option "Nomads there now"
+        - option "Nomads been"
+        - option "Men nomads now"
+        - option "Women nomads now"
+        - option "Nomads % of population"
+        - option "Nomads % of tourists"
+        - option "Number of reviews"
+        - option "Trip duration (median)"
+        - option "Pageviews"
+        - option "Pageviews growth"
+        - option "Nomads gender ratio"
+        - option "Nomad vs. local gender ratio"
+        - option "Nomads.com Chat messages"
+        - option "Likes from members"
+        - option "Dislikes from members"
+        - option "Like/dislike ratio"
+        - option "Liked percentage"
+        - option "Likes from locals"
+        - option "Dislikes from locals"
+        - option "Like/dislike ratio by men"
+        - option "Like/dislike ratio by women"
+        - option "Cost for nomad"
+        - option "Cost for local"
+        - option "Cost for expat"
+        - option "Growth in trips 5Y"
+        - option "Growth in trips 2Y"
+        - option "Growth in trips 1Y"
+        - option "Tourism growth 2020"
+        - option "Tourists per year"
+        - option "Tourists per capita"
+        - option "Return rate for nomads"
+        - option "Distance to Canada"
+        - option "Flight time from Canada"
+        - option "Altitude"
+        - option "Climate"
+        - option "Hotel price"
+        - option "Airbnb price"
+        - option "Rent price 1br"
+        - option "Airbnb price vs. rent price"
+        - option "House price (median)"
+        - option "Beer price"
+        - option "Air quality (now)"
+        - option "Air quality (annual avg)"
+        - option "Sustainability (EPI)"
+        - option "CO2 emissions"
+        - option "CO2 per capita"
+        - option "Noise pollution"
+        - option "Light pollution"
+        - option "UV index"
+        - option "Commute time"
+        - option "Nightlife"
+        - option "Adult nightlife"
+        - option "Female safety"
+        - option "Foreigner friendliness"
+        - option "Racial tolerance"
+        - option "Freedom of speech"
+        - option "Power cuts"
+        - option "Democracy"
+        - option "Human Development Index"
+        - option "Education"
+        - option "Religious"
+        - option "Islamic"
+        - option "Population"
+        - option "Population density"
+        - option "Happiness"
+        - option "Intelligence (IQ)"
+        - option "LGBTQ+ friendliness"
+        - option "Refugees per 1,000 ppl"
+        - option "Refugees by country of origin"
+        - option "Density of people"
+        - option "Legal drinking age"
+        - option "Sexual partners avg"
+        - option "Sexual openness"
+        - option "Racial tolerance"
+        - option "Income / GDP per capita"
+        - option "Growth rate economy (GDP)"
+        - option "Income inequality"
+        - option "Labor productivity"
+        - option "Gender equality"
+        - option "Gender pay gap"
+        - option "Venture capital"
+        - option "Venture capital per capita"
+        - option "Tax rate (% of GDP)"
+        - option "Cost-to-income ratio"
+        - option "Tax per capita"
+        - option "Product quality"
+        - option "Birth rate"
+        - option "Homelessness"
+        - option "Gender ratio"
+        - option "Gender ratio (inv)"
+        - option "Gender ratio (young)"
+        - option "Gender ratio (young, inv)"
+        - option "Height"
+        - option "Height men"
+        - option "Height women"
+        - option "Overweight rate (BMI>25)"
+        - option "Obesity rate (BMI>30)"
+        - option "Body mass index men"
+        - option "Body mass index women"
+        - option "Plastic surgery"
+        - option "Diabetes prevalence"
+        - option "Smoking % / pop"
+        - option "Smoking packs / year"
+        - option "Alcohol consumption"
+        - option "Calorie consumption"
+        - option "Carb to protein consumption ratio"
+        - option "Carbs consumption %"
+        - option "Protein consumption %"
+        - option "Fats consumption %"
+        - option "Sugar consumption"
+        - option "Fat consumption"
+        - option "Protein consumption"
+        - option "Heart disease death rate"
+        - option "Cancer rate"
+        - option "Life expectancy"
+        - option "Median age"
+        - option "Healthcare"
+        - option "Hospital ranking"
+        - option "Suicide rate"
+        - option "Crossfit gyms"
+        - option "COVID cases"
+        - option "COVID cases per 1M inhabitants"
+        - option "COVID deaths"
+        - option "COVID deaths per 1M inhabitants"
+        - option "COVID tests"
+        - option "COVID tests per 1M inhabitants"
+        - option "COVID cases/tests"
+        - option "COVID case fatality rate"
+        - option "Guns per capita"
+        - option "Murder rate"
+        - option "Suicide rate"
+        - option "Natural disaster risk"
+        - option "Female safety"
+        - option "LGBT safety"
+        - option "Safety"
+        - option "Traffic safety"
+        - option "Hierarchical"
+        - option "Masculinity"
+        - option "Risk avoidance"
+        - option "Individualism"
+        - option "Ex-colony"
+        - option "Ex-colony (now non native pop)"
+        - option "Ex-colony (now native pop)"
+        - option "Tag count"
+        - option "Hipsters"
+        - option "Suits"
+        - option "Normies"
+        - option "Tourists"
+        - option "Students"
+        - option "Rich"
+        - option "Temperature January"
+        - option "Temperature February"
+        - option "Temperature March"
+        - option "Temperature April"
+        - option "Temperature May"
+        - option "Temperature June"
+        - option "Temperature July"
+        - option "Temperature August"
+        - option "Temperature September"
+        - option "Temperature October"
+        - option "Temperature November"
+        - option "Temperature December"
+        - option "UV index January"
+        - option "UV index February"
+        - option "UV index March"
+        - option "UV index April"
+        - option "UV index May"
+        - option "UV index June"
+        - option "UV index July"
+        - option "UV index August"
+        - option "UV index September"
+        - option "UV index October"
+        - option "UV index November"
+        - option "UV index December"
+        - option "Humidity January"
+        - option "Humidity February"
+        - option "Humidity March"
+        - option "Humidity April"
+        - option "Humidity May"
+        - option "Humidity June"
+        - option "Humidity July"
+        - option "Humidity August"
+        - option "Humidity September"
+        - option "Humidity October"
+        - option "Humidity November"
+        - option "Humidity December"
+        - option "Nomads there in January"
+        - option "Nomads there in February"
+        - option "Nomads there in March"
+        - option "Nomads there in April"
+        - option "Nomads there in May"
+        - option "Nomads there in June"
+        - option "Nomads there in July"
+        - option "Nomads there in August"
+        - option "Nomads there in September"
+        - option "Nomads there in October"
+        - option "Nomads there in November"
+        - option "Nomads there in December"
+        - option "Nomad score in January"
+        - option "Nomad score in February"
+        - option "Nomad score in March"
+        - option "Nomad score in April"
+        - option "Nomad score in May"
+        - option "Nomad score in June"
+        - option "Nomad score in July"
+        - option "Nomad score in August"
+        - option "Nomad score in September"
+        - option "Nomad score in October"
+        - option "Nomad score in November"
+        - option "Nomad score in December"
+        - option "Latitude (N to S)"
+        - option "Longitude (E to W)"
+      - combobox "Change view:" [ref=e88] [cursor=pointer]:
+        - option "Grid view" [selected]
+        - option "Map view"
+        - option "Chart view"
+      - generic [ref=e89] [cursor=pointer]: Compare
+    - list [ref=e90]:
+      - generic [ref=e91]:
+        - generic [ref=e93] [cursor=pointer]:
+          - img "Get insured" [ref=e94]
+          - generic [ref=e95]:
+            - text: Global travel and health coverage for nomads, starting at $2/day
+            - generic [ref=e96]: Get insured
+          - paragraph [ref=e97]: Ad
+        - generic [ref=e98]:
+          - strong [ref=e99]: 🥥 Next meetups (14/mo)
+          - 'link "São Paulo Tue 14th Apr: São Paulo 4 RSVPs b373a4370537811663ee5e4912417522 850b46bbd46b93d0f8e1bdd21a4ac551 7bff76263cc49a6e9cd2f9467d4d5080 5923480bd545ed5c44678a729b5176da" [ref=e100] [cursor=pointer]':
+            - /url: "javascript:"
+            - img "São Paulo" [ref=e101]
+            - generic [ref=e102]:
+              - text: "Tue 14th Apr: São Paulo"
+              - generic [ref=e103]: 4 RSVPs
+            - img "b373a4370537811663ee5e4912417522" [ref=e104]
+            - img "850b46bbd46b93d0f8e1bdd21a4ac551" [ref=e105]
+            - img "7bff76263cc49a6e9cd2f9467d4d5080" [ref=e106]
+            - img "5923480bd545ed5c44678a729b5176da" [ref=e107]
+          - 'link "Asuncion Thu 9th Apr: Asuncion 1 RSVPs" [ref=e109] [cursor=pointer]':
+            - /url: "javascript:"
+            - img "Asuncion" [ref=e110]
+            - generic [ref=e111]:
+              - text: "Thu 9th Apr: Asuncion"
+              - generic [ref=e112]: 1 RSVPs
+          - 'link "Porto Tue 7th Apr: Porto 1 RSVPs" [ref=e114] [cursor=pointer]':
+            - /url: "javascript:"
+            - img "Porto" [ref=e115]
+            - generic [ref=e116]:
+              - text: "Tue 7th Apr: Porto"
+              - generic [ref=e117]: 1 RSVPs
+          - 'link "Osaka Sat 4th Apr: Osaka 1 RSVPs" [ref=e119] [cursor=pointer]':
+            - /url: "javascript:"
+            - img "Osaka" [ref=e120]
+            - generic [ref=e121]:
+              - text: "Sat 4th Apr: Osaka"
+              - generic [ref=e122]: 1 RSVPs
+          - 'link "Kuala Lumpur Sat 4th Apr: Kuala Lumpur 3 RSVPs 2c70039be0d78a1dada037b885fe423a 2d05efafd2290c29fb9ef63900d4f86b 2eaed3ce0eefdf0c2f817920efa59607" [ref=e124] [cursor=pointer]':
+            - /url: "javascript:"
+            - img "Kuala Lumpur" [ref=e125]
+            - generic [ref=e126]:
+              - text: "Sat 4th Apr: Kuala Lumpur"
+              - generic [ref=e127]: 3 RSVPs
+            - img "2c70039be0d78a1dada037b885fe423a" [ref=e128]
+            - img "2d05efafd2290c29fb9ef63900d4f86b" [ref=e129]
+            - img "2eaed3ce0eefdf0c2f817920efa59607" [ref=e130]
+          - link "See upcoming meetups" [ref=e132] [cursor=pointer]:
+            - /url: /meetups
+        - listitem [ref=e133]:
+          - link "Visit Places Where It is Easy to Make Friends" [ref=e136] [cursor=pointer]:
+            - /url: /places-where-it-is-easy-to-make-friends
+          - generic: Today's pick
+          - img "Visit Places Where It is Easy to Make Friends" [ref=e138]
+          - generic [ref=e140]: 600x viewed
+        - generic [ref=e141]:
+          - strong [ref=e142]: 🛩 Traveling now (28)
+          - link "A nomad" [ref=e143] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e144]
+          - link "A nomad" [ref=e145] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e146]
+          - link "A nomad" [ref=e147] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e148]
+          - link "A nomad" [ref=e149] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e150]
+          - link "A nomad" [ref=e151] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e152]
+          - link "A nomad" [ref=e153] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e154]
+          - link "A nomad" [ref=e155] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e156]
+          - link "A nomad" [ref=e157] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e158]
+          - link "A nomad" [ref=e159] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e160]
+          - link "A nomad" [ref=e161] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e162]
+          - link "A nomad" [ref=e163] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e164]
+          - link "A nomad" [ref=e165] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e166]
+          - link "A nomad" [ref=e167] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e168]
+          - link "A nomad" [ref=e169] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e170]
+          - link "A nomad" [ref=e171] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e172]
+          - link "A nomad" [ref=e173] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e174]
+          - link "A nomad" [ref=e175] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e176]
+          - link "A nomad" [ref=e177] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e178]
+          - link "A nomad" [ref=e179] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e180]
+          - link "A nomad" [ref=e181] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "A nomad" [ref=e182]
+        - generic [ref=e183]:
+          - strong [ref=e184]: 👋 New members (825/mo)
+          - link "amelicia" [ref=e185] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "amelicia" [ref=e186]
+          - link "ionikmomo" [ref=e187] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "ionikmomo" [ref=e188]
+          - link "ihaveafreewill" [ref=e189] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "ihaveafreewill" [ref=e190]
+          - link "nancybhatia" [ref=e191] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "nancybhatia" [ref=e192]
+          - link "gabriel26" [ref=e193] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "gabriel26" [ref=e194]
+          - link "andreskebe" [ref=e195] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "andreskebe" [ref=e196]
+          - link "muermeltierefr" [ref=e197] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "muermeltierefr" [ref=e198]
+          - link "borlinio" [ref=e199] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "borlinio" [ref=e200]
+          - link "fieldsandheels" [ref=e201] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "fieldsandheels" [ref=e202]
+          - link "benjaminmahmood" [ref=e203] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "benjaminmahmood" [ref=e204]
+          - link "chrisyu" [ref=e205] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "chrisyu" [ref=e206]
+          - link "diraaaa" [ref=e207] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "diraaaa" [ref=e208]
+          - link "mattyreed1" [ref=e209] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "mattyreed1" [ref=e210]
+          - link "swarna" [ref=e211] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "swarna" [ref=e212]
+          - link "nicolemscott" [ref=e213] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "nicolemscott" [ref=e214]
+          - link "dantagor" [ref=e215] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "dantagor" [ref=e216]
+          - link "hanaamar" [ref=e217] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "hanaamar" [ref=e218]
+          - link "nikitakle" [ref=e219] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "nikitakle" [ref=e220]
+          - link "nastiag" [ref=e221] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "nastiag" [ref=e222]
+          - link "mermaid" [ref=e223] [cursor=pointer]:
+            - /url: "javascript:"
+            - img "mermaid" [ref=e224]
+        - generic [ref=e226] [cursor=pointer]:
+          - img "Get residency" [ref=e227]
+          - generic [ref=e228]:
+            - text: "Get legal residency in 🇪🇸 Spain or 🇵🇹 Portugal. Your one-stop-shop for all your moving needs: visas, taxes, NIFs, bank accounts, and more."
+            - generic [ref=e229]: Get residency
+          - paragraph [ref=e230]: Ad
+        - generic [ref=e231]:
+          - strong [ref=e232]: 🤩 New Nomads.com chat
+          - link [ref=e233] [cursor=pointer]:
+            - /url: /telegram
+            - img [ref=e234]
+          - link "Join the chat" [ref=e235] [cursor=pointer]:
+            - /url: /chat
+      - listitem [ref=e236]:
+        - generic [ref=e237]:
+          - heading "Bangkok" [level=2] [ref=e238]:
+            - link "Bangkok":
+              - /url: /bangkok
+          - heading "Thailand" [level=3] [ref=e239]:
+            - link "Thailand":
+              - /url: "/country/{country-slug}"
+        - generic: Popular
+        - img "Bangkok for a Digital Nomad" [ref=e241]
+        - generic [ref=e242]:
+          - paragraph
+          - generic [ref=e243]: ⭐️ Overall
+          - generic [ref=e246]: 💵 Cost
+          - generic [ref=e250]: 📡 Internet
+          - generic [ref=e254]: 👍 Liked
+          - generic [ref=e258]: 👮 Safety
+        - generic [ref=e262]:
+          - generic [ref=e263]:
+            - text: ☀️
+            - generic [ref=e264]:
+              - generic [ref=e265]:
+                - text: Feels
+                - generic [ref=e266]: 46°
+              - generic [ref=e267]: 34°
+            - generic [ref=e268]: 🥵
+            - generic [ref=e269]:
+              - generic [ref=e270]: AQI
+              - generic [ref=e271]: "90"
+            - generic [ref=e272]: 😷
+          - generic [ref=e274]: "1"
+          - generic [ref=e275]:
+            - text: $1,576 / mo
+            - generic [ref=e276]: for a nomad
+          - generic [ref=e277]:
+            - img [ref=e279]
+            - generic [ref=e281]:
+              - text: "24"
+              - generic [ref=e282]: Mbps
+      - listitem [ref=e283]:
+        - generic [ref=e284]:
+          - heading "Da Nang" [level=2] [ref=e285]:
+            - link "Da Nang":
+              - /url: /da-nang
+          - heading "Vietnam" [level=3] [ref=e286]:
+            - link "Vietnam":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Da Nang for a Digital Nomad" [ref=e288]
+        - generic [ref=e289]:
+          - paragraph
+          - generic [ref=e290]: ⭐️ Overall
+          - generic [ref=e293]: 💵 Cost
+          - generic [ref=e297]: 📡 Internet
+          - generic [ref=e301]: 👍 Liked
+          - generic [ref=e305]: 👮 Safety
+        - generic [ref=e309]:
+          - generic [ref=e310]:
+            - text: 🌥
+            - generic [ref=e311]:
+              - generic [ref=e312]:
+                - text: Feels
+                - generic [ref=e313]: 43°
+              - generic [ref=e314]: 32°
+            - generic [ref=e315]: 🥵
+            - generic [ref=e316]:
+              - generic [ref=e317]: AQI
+              - generic [ref=e318]: "46"
+          - generic [ref=e320]: "2"
+          - generic [ref=e321]:
+            - text: $1,175 / mo
+            - generic [ref=e322]: for a nomad
+          - generic [ref=e323]:
+            - img [ref=e325]
+            - generic [ref=e327]:
+              - text: "9"
+              - generic [ref=e328]: Mbps
+      - listitem [ref=e329]:
+        - generic [ref=e330]:
+          - heading "Tokyo" [level=2] [ref=e331]:
+            - link "Tokyo":
+              - /url: /tokyo
+          - heading "Japan" [level=3] [ref=e332]:
+            - link "Japan":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Tokyo for a Digital Nomad" [ref=e334]
+        - generic [ref=e335]:
+          - paragraph
+          - generic [ref=e336]: ⭐️ Overall
+          - generic [ref=e339]: 💵 Cost
+          - generic [ref=e343]: 📡 Internet
+          - generic [ref=e347]: 👍 Liked
+          - generic [ref=e351]: 👮 Safety
+        - generic [ref=e355]:
+          - generic [ref=e356]:
+            - text: 🌧
+            - generic [ref=e357]:
+              - generic [ref=e358]:
+                - text: Feels
+                - generic [ref=e359]: 19°
+              - generic [ref=e360]: 19°
+            - generic [ref=e361]:
+              - generic [ref=e362]: AQI
+              - generic [ref=e363]: "57"
+            - generic [ref=e364]: 😷
+          - generic [ref=e366]: "3"
+          - generic [ref=e367]:
+            - text: $3,083 / mo
+            - generic [ref=e368]: for a nomad
+          - generic [ref=e369]:
+            - img [ref=e371]
+            - generic [ref=e373]:
+              - text: "27"
+              - generic [ref=e374]: Mbps
+      - listitem [ref=e375]:
+        - generic [ref=e376]:
+          - heading "Uluwatu, Bali" [level=2] [ref=e377]:
+            - link "Uluwatu, Bali":
+              - /url: /uluwatu
+          - heading "Indonesia" [level=3] [ref=e378]:
+            - link "Indonesia":
+              - /url: "/country/{country-slug}"
+        - img "Uluwatu for a Digital Nomad" [ref=e380]
+        - generic [ref=e381]:
+          - paragraph
+          - generic [ref=e382]: ⭐️ Overall
+          - generic [ref=e385]: 💵 Cost
+          - generic [ref=e389]: 📡 Internet
+          - generic [ref=e393]: 👍 Liked
+          - generic [ref=e397]: 👮 Safety
+        - generic [ref=e401]:
+          - generic [ref=e402]:
+            - text: 🌥
+            - generic [ref=e403]:
+              - generic [ref=e404]:
+                - text: Feels
+                - generic [ref=e405]: 38°
+              - generic [ref=e406]: 30°
+            - generic [ref=e407]: 🥵
+            - generic [ref=e408]:
+              - generic [ref=e409]: AQI
+              - generic [ref=e410]: "12"
+          - generic [ref=e412]: "4"
+          - generic [ref=e413]:
+            - text: $2,094 / mo
+            - generic [ref=e414]: for a nomad
+          - generic [ref=e415]:
+            - img [ref=e417]
+            - generic [ref=e419]:
+              - text: "19"
+              - generic [ref=e420]: Mbps
+      - listitem [ref=e421]:
+        - generic [ref=e422]:
+          - heading "Seoul" [level=2] [ref=e423]:
+            - link "Seoul":
+              - /url: /seoul
+          - heading "South Korea" [level=3] [ref=e424]:
+            - link "South Korea":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Seoul for a Digital Nomad" [ref=e426]
+        - generic [ref=e427]:
+          - paragraph
+          - generic [ref=e428]: ⭐️ Overall
+          - generic [ref=e431]: 💵 Cost
+          - generic [ref=e435]: 📡 Internet
+          - generic [ref=e439]: 👍 Liked
+          - generic [ref=e443]: 👮 Safety
+        - generic [ref=e447]:
+          - generic [ref=e448]:
+            - text: 🌧
+            - generic [ref=e449]:
+              - generic [ref=e450]:
+                - text: Feels
+                - generic [ref=e451]: 12°
+              - generic [ref=e452]: 12°
+            - generic [ref=e453]:
+              - generic [ref=e454]: AQI
+              - generic [ref=e455]: "70"
+            - generic [ref=e456]: 😷
+          - generic [ref=e458]: "5"
+          - generic [ref=e459]:
+            - text: $2,493 / mo
+            - generic [ref=e460]: for a nomad
+          - generic [ref=e461]:
+            - img [ref=e463]
+            - generic [ref=e465]:
+              - text: "33"
+              - generic [ref=e466]: Mbps
+      - listitem [ref=e467]:
+        - generic [ref=e468]:
+          - heading "Buenos Aires" [level=2] [ref=e469]:
+            - link "Buenos Aires":
+              - /url: /buenos-aires
+          - heading "Argentina" [level=3] [ref=e470]:
+            - link "Argentina":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Buenos Aires for a Digital Nomad" [ref=e472]
+        - generic [ref=e473]:
+          - paragraph
+          - generic [ref=e474]: ⭐️ Overall
+          - generic [ref=e477]: 💵 Cost
+          - generic [ref=e481]: 📡 Internet
+          - generic [ref=e485]: 👍 Liked
+          - generic [ref=e489]: 👮 Safety
+        - generic [ref=e493]:
+          - generic [ref=e494]:
+            - text: 🌥
+            - generic [ref=e495]:
+              - generic [ref=e496]:
+                - text: Feels
+                - generic [ref=e497]: 21°
+              - generic [ref=e498]: 20°
+          - generic [ref=e500]: "6"
+          - generic [ref=e501]:
+            - text: $1,694 / mo
+            - generic [ref=e502]: for a nomad
+          - generic [ref=e503]:
+            - img [ref=e505]
+            - generic [ref=e507]:
+              - text: "13"
+              - generic [ref=e508]: Mbps
+      - listitem [ref=e509]:
+        - generic [ref=e510]:
+          - heading "Melbourne" [level=2] [ref=e511]:
+            - link "Melbourne":
+              - /url: /melbourne
+          - heading "Australia" [level=3] [ref=e512]:
+            - link "Australia":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Melbourne for a Digital Nomad" [ref=e514]
+        - generic [ref=e515]:
+          - paragraph
+          - generic [ref=e516]: ⭐️ Overall
+          - generic [ref=e519]: 💵 Cost
+          - generic [ref=e523]: 📡 Internet
+          - generic [ref=e527]: 👍 Liked
+          - generic [ref=e531]: 👮 Safety
+        - generic [ref=e535]:
+          - generic [ref=e536]:
+            - text: 🌧
+            - generic [ref=e537]:
+              - generic [ref=e538]:
+                - text: Feels
+                - generic [ref=e539]: 23°
+              - generic [ref=e540]: 23°
+            - generic [ref=e541]:
+              - generic [ref=e542]: AQI
+              - generic [ref=e543]: "77"
+            - generic [ref=e544]: 😷
+          - generic [ref=e546]: "7"
+          - generic [ref=e547]:
+            - text: $3,773 / mo
+            - generic [ref=e548]: for a nomad
+          - generic [ref=e549]:
+            - img [ref=e551]
+            - generic [ref=e553]:
+              - text: "19"
+              - generic [ref=e554]: Mbps
+      - listitem [ref=e555]:
+        - generic [ref=e556]:
+          - heading "Auckland" [level=2] [ref=e557]:
+            - link "Auckland":
+              - /url: /auckland
+          - heading "New Zealand" [level=3] [ref=e558]:
+            - link "New Zealand":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Auckland for a Digital Nomad" [ref=e560]
+        - generic [ref=e561]:
+          - paragraph
+          - generic [ref=e562]: ⭐️ Overall
+          - generic [ref=e565]: 💵 Cost
+          - generic [ref=e569]: 📡 Internet
+          - generic [ref=e573]: 👍 Liked
+          - generic [ref=e577]: 👮 Safety
+        - generic [ref=e581]:
+          - generic [ref=e582]:
+            - text: 🌥
+            - generic [ref=e583]:
+              - generic [ref=e584]:
+                - text: Feels
+                - generic [ref=e585]: 21°
+              - generic [ref=e586]: 20°
+            - generic [ref=e587]:
+              - generic [ref=e588]: AQI
+              - generic [ref=e589]: "14"
+          - generic [ref=e591]: "8"
+          - generic [ref=e592]:
+            - text: $3,279 / mo
+            - generic [ref=e593]: for a nomad
+          - generic [ref=e594]:
+            - img [ref=e596]
+            - generic [ref=e598]:
+              - text: "25"
+              - generic [ref=e599]: Mbps
+      - listitem [ref=e600]:
+        - generic [ref=e601]:
+          - heading "Berlin" [level=2] [ref=e602]:
+            - link "Berlin":
+              - /url: /berlin
+          - heading "Germany" [level=3] [ref=e603]:
+            - link "Germany":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Berlin for a Digital Nomad" [ref=e605]
+        - generic [ref=e606]:
+          - paragraph
+          - generic [ref=e607]: ⭐️ Overall
+          - generic [ref=e610]: 💵 Cost
+          - generic [ref=e614]: 📡 Internet
+          - generic [ref=e618]: 👍 Liked
+          - generic [ref=e622]: 👮 Safety
+        - generic [ref=e626]:
+          - generic [ref=e627]:
+            - text: ☀️
+            - generic [ref=e628]:
+              - generic [ref=e629]:
+                - text: Feels
+                - generic [ref=e630]: 8°
+              - generic [ref=e631]: 9°
+            - generic [ref=e632]:
+              - generic [ref=e633]: AQI
+              - generic [ref=e634]: "42"
+          - generic [ref=e636]: "9"
+          - generic [ref=e637]:
+            - text: $4,179 / mo
+            - generic [ref=e638]: for a nomad
+          - generic [ref=e639]:
+            - img [ref=e641]
+            - generic [ref=e643]:
+              - text: "27"
+              - generic [ref=e644]: Mbps
+      - listitem [ref=e645]:
+        - generic [ref=e646]:
+          - heading "Cape Town" [level=2] [ref=e647]:
+            - link "Cape Town":
+              - /url: /cape-town
+          - heading "South Africa" [level=3] [ref=e648]:
+            - link "South Africa":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Cape Town for a Digital Nomad" [ref=e650]
+        - generic [ref=e651]:
+          - paragraph
+          - generic [ref=e652]: ⭐️ Overall
+          - generic [ref=e655]: 💵 Cost
+          - generic [ref=e659]: 📡 Internet
+          - generic [ref=e663]: 👍 Liked
+          - generic [ref=e667]: 👮 Safety
+        - generic [ref=e671]:
+          - generic [ref=e672]:
+            - text: ☀️
+            - generic [ref=e673]:
+              - generic [ref=e674]:
+                - text: Feels
+                - generic [ref=e675]: 30°
+              - generic [ref=e676]: 28°
+            - generic [ref=e677]:
+              - generic [ref=e678]: AQI
+              - generic [ref=e679]: "174"
+            - generic [ref=e680]: 😷
+          - generic [ref=e682]: "10"
+          - generic [ref=e683]:
+            - text: $2,630 / mo
+            - generic [ref=e684]: for a nomad
+          - generic [ref=e685]:
+            - img [ref=e687]
+            - generic [ref=e689]:
+              - text: "9"
+              - generic [ref=e690]: Mbps
+      - listitem [ref=e691]:
+        - generic [ref=e692]:
+          - heading "Budapest" [level=2] [ref=e693]:
+            - link "Budapest":
+              - /url: /budapest
+          - heading "Hungary" [level=3] [ref=e694]:
+            - link "Hungary":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Budapest for a Digital Nomad" [ref=e696]
+        - generic [ref=e697]:
+          - paragraph
+          - generic [ref=e698]: ⭐️ Overall
+          - generic [ref=e701]: 💵 Cost
+          - generic [ref=e705]: 📡 Internet
+          - generic [ref=e709]: 👍 Liked
+          - generic [ref=e713]: 👮 Safety
+        - generic [ref=e717]:
+          - generic [ref=e718]:
+            - text: ☀️
+            - generic [ref=e719]:
+              - generic [ref=e720]:
+                - text: Feels
+                - generic [ref=e721]: 11°
+              - generic [ref=e722]: 11°
+            - generic [ref=e723]:
+              - generic [ref=e724]: AQI
+              - generic [ref=e725]: "72"
+            - generic [ref=e726]: 😷
+          - generic [ref=e728]: "11"
+          - generic [ref=e729]:
+            - text: $2,758 / mo
+            - generic [ref=e730]: for a nomad
+          - generic [ref=e731]:
+            - img [ref=e733]
+            - generic [ref=e735]:
+              - text: "33"
+              - generic [ref=e736]: Mbps
+      - listitem [ref=e737]:
+        - generic [ref=e738]:
+          - heading "Mexico City" [level=2] [ref=e739]:
+            - link "Mexico City":
+              - /url: /mexico-city
+          - heading "Mexico" [level=3] [ref=e740]:
+            - link "Mexico":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Mexico City for a Digital Nomad" [ref=e742]
+        - generic [ref=e743]:
+          - paragraph
+          - generic [ref=e744]: ⭐️ Overall
+          - generic [ref=e747]: 💵 Cost
+          - generic [ref=e751]: 📡 Internet
+          - generic [ref=e755]: 👍 Liked
+          - generic [ref=e759]: 👮 Safety
+        - generic [ref=e763]:
+          - generic [ref=e764]:
+            - text: ☀️
+            - generic [ref=e765]:
+              - generic [ref=e766]:
+                - text: Feels
+                - generic [ref=e767]: 21°
+              - generic [ref=e768]: 21°
+            - generic [ref=e769]:
+              - generic [ref=e770]: AQI
+              - generic [ref=e771]: "151"
+            - generic [ref=e772]: 😷
+          - generic [ref=e774]: "12"
+          - generic [ref=e775]:
+            - text: $2,240 / mo
+            - generic [ref=e776]: for a nomad
+          - generic [ref=e777]:
+            - img [ref=e779]
+            - generic [ref=e781]:
+              - text: "12"
+              - generic [ref=e782]: Mbps
+      - listitem [ref=e783]:
+        - generic [ref=e784]:
+          - heading "Kuala Lumpur" [level=2] [ref=e785]:
+            - link "Kuala Lumpur":
+              - /url: /kuala-lumpur
+          - heading "Malaysia" [level=3] [ref=e786]:
+            - link "Malaysia":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Kuala Lumpur for a Digital Nomad" [ref=e788]
+        - generic [ref=e789]:
+          - paragraph
+          - generic [ref=e790]: ⭐️ Overall
+          - generic [ref=e793]: 💵 Cost
+          - generic [ref=e797]: 📡 Internet
+          - generic [ref=e801]: 👍 Liked
+          - generic [ref=e805]: 👮 Safety
+        - generic [ref=e809]:
+          - generic [ref=e810]:
+            - text: 🌧
+            - generic [ref=e811]:
+              - generic [ref=e812]:
+                - text: Feels
+                - generic [ref=e813]: 43°
+              - generic [ref=e814]: 32°
+            - generic [ref=e815]: 🥵
+          - generic [ref=e817]: "13"
+          - generic [ref=e818]:
+            - text: $1,607 / mo
+            - generic [ref=e819]: for a nomad
+          - generic [ref=e820]:
+            - img [ref=e822]
+            - generic [ref=e824]:
+              - text: "18"
+              - generic [ref=e825]: Mbps
+      - listitem [ref=e826]:
+        - generic [ref=e827]:
+          - heading "Dallas, TX" [level=2] [ref=e828]:
+            - link "Dallas, TX":
+              - /url: /dallas
+          - heading "United States" [level=3] [ref=e829]:
+            - link "United States":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Dallas for a Digital Nomad" [ref=e831]
+        - generic [ref=e832]:
+          - paragraph
+          - generic [ref=e833]: ⭐️ Overall
+          - generic [ref=e836]: 💵 Cost
+          - generic [ref=e840]: 📡 Internet
+          - generic [ref=e844]: 👍 Liked
+          - generic [ref=e848]: 👮 Safety
+        - generic [ref=e852]:
+          - generic [ref=e853]:
+            - text: ☀️
+            - generic [ref=e854]:
+              - generic [ref=e855]:
+                - text: Feels
+                - generic [ref=e856]: 24°
+              - generic [ref=e857]: 24°
+          - generic [ref=e859]: "14"
+          - generic [ref=e860]:
+            - text: $3,999 / mo
+            - generic [ref=e861]: for a nomad
+          - generic [ref=e862]:
+            - img [ref=e864]
+            - generic [ref=e866]:
+              - text: "71"
+              - generic [ref=e867]: Mbps
+      - listitem [ref=e868]:
+        - generic [ref=e869]:
+          - heading "Aveiro" [level=2] [ref=e870]:
+            - link "Aveiro":
+              - /url: /aveiro
+          - heading "Portugal" [level=3] [ref=e871]:
+            - link "Portugal":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Aveiro for a Digital Nomad" [ref=e873]
+        - generic [ref=e874]:
+          - paragraph
+          - generic [ref=e875]: ⭐️ Overall
+          - generic [ref=e878]: 💵 Cost
+          - generic [ref=e882]: 📡 Internet
+          - generic [ref=e886]: 👍 Liked
+          - generic [ref=e890]: 👮 Safety
+        - generic [ref=e894]:
+          - generic [ref=e895]:
+            - text: ☀️
+            - generic [ref=e896]:
+              - generic [ref=e897]:
+                - text: Feels
+                - generic [ref=e898]: 20°
+              - generic [ref=e899]: 19°
+          - generic [ref=e901]: "15"
+          - generic [ref=e902]:
+            - text: $2,803 / mo
+            - generic [ref=e903]: for a nomad
+          - generic [ref=e904]:
+            - img [ref=e906]
+            - generic [ref=e908]:
+              - text: "36"
+              - generic [ref=e909]: Mbps
+      - listitem [ref=e910]:
+        - generic [ref=e911]:
+          - heading "Ericeira" [level=2] [ref=e912]:
+            - link "Ericeira":
+              - /url: /ericeira
+          - heading "Portugal" [level=3] [ref=e913]:
+            - link "Portugal":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Ericeira for a Digital Nomad" [ref=e915]
+        - generic [ref=e916]:
+          - paragraph
+          - generic [ref=e917]: ⭐️ Overall
+          - generic [ref=e920]: 💵 Cost
+          - generic [ref=e924]: 📡 Internet
+          - generic [ref=e928]: 👍 Liked
+          - generic [ref=e932]: 👮 Safety
+        - generic [ref=e936]:
+          - generic [ref=e937]:
+            - text: 🌥
+            - generic [ref=e938]:
+              - generic [ref=e939]:
+                - text: Feels
+                - generic [ref=e940]: 21°
+              - generic [ref=e941]: 20°
+          - generic [ref=e943]: "16"
+          - generic [ref=e944]:
+            - text: $3,631 / mo
+            - generic [ref=e945]: for a nomad
+          - generic [ref=e946]:
+            - img [ref=e948]
+            - generic [ref=e950]:
+              - text: "89"
+              - generic [ref=e951]: Mbps
+      - listitem [ref=e952]:
+        - generic [ref=e953]:
+          - heading "Timisoara" [level=2] [ref=e954]:
+            - link "Timisoara":
+              - /url: /timisoara
+          - heading "Romania" [level=3] [ref=e955]:
+            - link "Romania":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Timisoara for a Digital Nomad" [ref=e957]
+        - generic [ref=e958]:
+          - paragraph
+          - generic [ref=e959]: ⭐️ Overall
+          - generic [ref=e962]: 💵 Cost
+          - generic [ref=e966]: 📡 Internet
+          - generic [ref=e970]: 👍 Liked
+          - generic [ref=e974]: 👮 Safety
+        - generic [ref=e978]:
+          - generic [ref=e979]:
+            - text: ☀️
+            - generic [ref=e980]:
+              - generic [ref=e981]:
+                - text: Feels
+                - generic [ref=e982]: 8°
+              - generic [ref=e983]: 9°
+            - generic [ref=e984]:
+              - generic [ref=e985]: AQI
+              - generic [ref=e986]: "34"
+          - generic [ref=e988]: "17"
+          - generic [ref=e989]:
+            - text: $2,111 / mo
+            - generic [ref=e990]: for a nomad
+          - generic [ref=e991]:
+            - img [ref=e993]
+            - generic [ref=e995]:
+              - text: "39"
+              - generic [ref=e996]: Mbps
+      - listitem [ref=e997]:
+        - generic [ref=e998]:
+          - heading "Amman" [level=2] [ref=e999]:
+            - link "Amman":
+              - /url: /amman
+          - heading "Jordan" [level=3] [ref=e1000]:
+            - link "Jordan":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Amman for a Digital Nomad" [ref=e1002]
+        - generic [ref=e1003]:
+          - paragraph
+          - generic [ref=e1004]: ⭐️ Overall
+          - generic [ref=e1007]: 💵 Cost
+          - generic [ref=e1011]: 📡 Internet
+          - generic [ref=e1015]: 👍 Liked
+          - generic [ref=e1019]: 👮 Safety
+        - generic [ref=e1023]:
+          - generic [ref=e1024]:
+            - text: 🌥
+            - generic [ref=e1025]:
+              - generic [ref=e1026]:
+                - text: Feels
+                - generic [ref=e1027]: 16°
+              - generic [ref=e1028]: 16°
+            - generic [ref=e1029]:
+              - generic [ref=e1030]: AQI
+              - generic [ref=e1031]: "31"
+          - generic [ref=e1033]: "18"
+          - generic [ref=e1034]:
+            - text: $1,852 / mo
+            - generic [ref=e1035]: for a nomad
+          - generic [ref=e1036]:
+            - img [ref=e1038]
+            - generic [ref=e1040]:
+              - text: "9"
+              - generic [ref=e1041]: Mbps
+      - listitem [ref=e1042]:
+        - generic [ref=e1043]:
+          - heading "Azores" [level=2] [ref=e1044]:
+            - link "Azores":
+              - /url: /azores
+          - heading "Portugal" [level=3] [ref=e1045]:
+            - link "Portugal":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Azores for a Digital Nomad" [ref=e1047]
+        - generic [ref=e1048]:
+          - paragraph
+          - generic [ref=e1049]: ⭐️ Overall
+          - generic [ref=e1052]: 💵 Cost
+          - generic [ref=e1056]: 📡 Internet
+          - generic [ref=e1060]: 👍 Liked
+          - generic [ref=e1064]: 👮 Safety
+        - generic [ref=e1068]:
+          - generic [ref=e1069]:
+            - text: 🌥
+            - generic [ref=e1070]:
+              - generic [ref=e1071]:
+                - text: Feels
+                - generic [ref=e1072]: 18°
+              - generic [ref=e1073]: 18°
+          - generic [ref=e1075]: "19"
+          - generic [ref=e1076]:
+            - text: $2,362 / mo
+            - generic [ref=e1077]: for a nomad
+          - generic [ref=e1078]:
+            - img [ref=e1080]
+            - generic [ref=e1082]:
+              - text: "42"
+              - generic [ref=e1083]: Mbps
+      - listitem [ref=e1084]:
+        - generic [ref=e1085]:
+          - heading "Barcelona" [level=2] [ref=e1086]:
+            - link "Barcelona":
+              - /url: /barcelona
+          - heading "Spain" [level=3] [ref=e1087]:
+            - link "Spain":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Barcelona for a Digital Nomad" [ref=e1089]
+        - generic [ref=e1090]:
+          - paragraph
+          - generic [ref=e1091]: ⭐️ Overall
+          - generic [ref=e1094]: 💵 Cost
+          - generic [ref=e1098]: 📡 Internet
+          - generic [ref=e1102]: 👍 Liked
+          - generic [ref=e1106]: 👮 Safety
+        - generic [ref=e1110]:
+          - generic [ref=e1111]:
+            - text: 🌤
+            - generic [ref=e1112]:
+              - generic [ref=e1113]:
+                - text: Feels
+                - generic [ref=e1114]: 22°
+              - generic [ref=e1115]: 22°
+            - generic [ref=e1116]:
+              - generic [ref=e1117]: AQI
+              - generic [ref=e1118]: "57"
+            - generic [ref=e1119]: 😷
+          - generic [ref=e1121]: "20"
+          - generic [ref=e1122]:
+            - text: $4,472 / mo
+            - generic [ref=e1123]: for a nomad
+          - generic [ref=e1124]:
+            - img [ref=e1126]
+            - generic [ref=e1128]:
+              - text: "34"
+              - generic [ref=e1129]: Mbps
+      - listitem [ref=e1130]:
+        - generic [ref=e1131]:
+          - heading "Jaipur" [level=2] [ref=e1132]:
+            - link "Jaipur":
+              - /url: /jaipur
+          - heading "India" [level=3] [ref=e1133]:
+            - link "India":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Jaipur for a Digital Nomad" [ref=e1135]
+        - generic [ref=e1136]:
+          - paragraph
+          - generic [ref=e1137]: ⭐️ Overall
+          - generic [ref=e1140]: 💵 Cost
+          - generic [ref=e1144]: 📡 Internet
+          - generic [ref=e1148]: 👍 Liked
+          - generic [ref=e1152]: 👮 Safety
+        - generic [ref=e1156]:
+          - generic [ref=e1157]:
+            - text: 🌤
+            - generic [ref=e1158]:
+              - generic [ref=e1159]:
+                - text: Feels
+                - generic [ref=e1160]: 28°
+              - generic [ref=e1161]: 28°
+          - generic [ref=e1163]: "21"
+          - generic [ref=e1164]:
+            - text: $1,002 / mo
+            - generic [ref=e1165]: for a nomad
+          - generic [ref=e1166]:
+            - img [ref=e1168]
+            - generic [ref=e1170]:
+              - text: "11"
+              - generic [ref=e1171]: Mbps
+      - listitem [ref=e1172]:
+        - generic [ref=e1173]:
+          - heading "Sydney" [level=2] [ref=e1174]:
+            - link "Sydney":
+              - /url: /sydney
+          - heading "Australia" [level=3] [ref=e1175]:
+            - link "Australia":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Sydney for a Digital Nomad" [ref=e1177]
+        - generic [ref=e1178]:
+          - paragraph
+          - generic [ref=e1179]: ⭐️ Overall
+          - generic [ref=e1182]: 💵 Cost
+          - generic [ref=e1186]: 📡 Internet
+          - generic [ref=e1190]: 👍 Liked
+          - generic [ref=e1194]: 👮 Safety
+        - generic [ref=e1198]:
+          - generic [ref=e1199]:
+            - text: ☀️
+            - generic [ref=e1200]:
+              - generic [ref=e1201]:
+                - text: Feels
+                - generic [ref=e1202]: 29°
+              - generic [ref=e1203]: 26°
+            - generic [ref=e1204]: 🥵
+            - generic [ref=e1205]:
+              - generic [ref=e1206]: AQI
+              - generic [ref=e1207]: "43"
+          - generic [ref=e1209]: "22"
+          - generic [ref=e1210]:
+            - text: $4,275 / mo
+            - generic [ref=e1211]: for a nomad
+          - generic [ref=e1212]:
+            - img [ref=e1214]
+            - generic [ref=e1216]:
+              - text: "19"
+              - generic [ref=e1217]: Mbps
+      - listitem [ref=e1218]:
+        - generic [ref=e1219]:
+          - heading "Valencia" [level=2] [ref=e1220]:
+            - link "Valencia":
+              - /url: /valencia
+          - heading "Spain" [level=3] [ref=e1221]:
+            - link "Spain":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Valencia for a Digital Nomad" [ref=e1223]
+        - generic [ref=e1224]:
+          - paragraph
+          - generic [ref=e1225]: ⭐️ Overall
+          - generic [ref=e1228]: 💵 Cost
+          - generic [ref=e1232]: 📡 Internet
+          - generic [ref=e1236]: 👍 Liked
+          - generic [ref=e1240]: 👮 Safety
+        - generic [ref=e1244]:
+          - generic [ref=e1245]:
+            - text: 🌥
+            - generic [ref=e1246]:
+              - generic [ref=e1247]:
+                - text: Feels
+                - generic [ref=e1248]: 25°
+              - generic [ref=e1249]: 25°
+          - generic [ref=e1251]: "23"
+          - generic [ref=e1252]:
+            - text: $3,710 / mo
+            - generic [ref=e1253]: for a nomad
+          - generic [ref=e1254]:
+            - img [ref=e1256]
+            - generic [ref=e1258]:
+              - text: "34"
+              - generic [ref=e1259]: Mbps
+      - listitem [ref=e1260]:
+        - generic [ref=e1261]:
+          - heading "Hong Kong" [level=2] [ref=e1262]:
+            - link "Hong Kong":
+              - /url: /hong-kong
+          - heading "Hong Kong" [level=3] [ref=e1263]:
+            - link "Hong Kong":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Hong Kong for a Digital Nomad" [ref=e1265]
+        - generic [ref=e1266]:
+          - paragraph
+          - generic [ref=e1267]: ⭐️ Overall
+          - generic [ref=e1270]: 💵 Cost
+          - generic [ref=e1274]: 📡 Internet
+          - generic [ref=e1278]: 👍 Liked
+          - generic [ref=e1282]: 👮 Safety
+        - generic [ref=e1286]:
+          - generic [ref=e1287]:
+            - text: 🌥
+            - generic [ref=e1288]:
+              - generic [ref=e1289]:
+                - text: Feels
+                - generic [ref=e1290]: 31°
+              - generic [ref=e1291]: 28°
+            - generic [ref=e1292]: 🥵
+          - generic [ref=e1294]: "24"
+          - generic [ref=e1295]:
+            - text: $2,757 / mo
+            - generic [ref=e1296]: for a nomad
+          - generic [ref=e1297]:
+            - img [ref=e1299]
+            - generic [ref=e1301]:
+              - text: "71"
+              - generic [ref=e1302]: Mbps
+      - listitem [ref=e1303]:
+        - generic [ref=e1304]:
+          - heading "Kraków" [level=2] [ref=e1305]:
+            - link "Kraków":
+              - /url: /krakow
+          - heading "Poland" [level=3] [ref=e1306]:
+            - link "Poland":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Kraków for a Digital Nomad" [ref=e1308]
+        - generic [ref=e1309]:
+          - paragraph
+          - generic [ref=e1310]: ⭐️ Overall
+          - generic [ref=e1313]: 💵 Cost
+          - generic [ref=e1317]: 📡 Internet
+          - generic [ref=e1321]: 👍 Liked
+          - generic [ref=e1325]: 👮 Safety
+        - generic [ref=e1329]:
+          - generic [ref=e1330]:
+            - text: 🌥
+            - generic [ref=e1331]:
+              - generic [ref=e1332]:
+                - text: Feels
+                - generic [ref=e1333]: 3°
+              - generic [ref=e1334]: 5°
+            - generic [ref=e1335]:
+              - generic [ref=e1336]: AQI
+              - generic [ref=e1337]: "59"
+            - generic [ref=e1338]: 😷
+          - generic [ref=e1340]: "25"
+          - generic [ref=e1341]:
+            - text: $2,564 / mo
+            - generic [ref=e1342]: for a nomad
+          - generic [ref=e1343]:
+            - img [ref=e1345]
+            - generic [ref=e1347]:
+              - text: "34"
+              - generic [ref=e1348]: Mbps
+      - listitem [ref=e1349]:
+        - generic [ref=e1350]:
+          - heading "New York City, NY" [level=2] [ref=e1351]:
+            - link "New York City, NY":
+              - /url: /new-york-city
+          - heading "United States" [level=3] [ref=e1352]:
+            - link "United States":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "New York City for a Digital Nomad" [ref=e1354]
+        - generic [ref=e1355]:
+          - paragraph
+          - generic [ref=e1356]: ⭐️ Overall
+          - generic [ref=e1359]: 💵 Cost
+          - generic [ref=e1363]: 📡 Internet
+          - generic [ref=e1367]: 👍 Liked
+          - generic [ref=e1371]: 👮 Safety
+        - generic [ref=e1375]:
+          - generic [ref=e1376]:
+            - text: ☀️
+            - generic [ref=e1377]:
+              - generic [ref=e1378]:
+                - text: Feels
+                - generic [ref=e1379]: 6°
+              - generic [ref=e1380]: 7°
+          - generic [ref=e1382]: "26"
+          - generic [ref=e1383]:
+            - text: $7,159 / mo
+            - generic [ref=e1384]: for a nomad
+          - generic [ref=e1385]:
+            - img [ref=e1387]
+            - generic [ref=e1389]:
+              - text: "28"
+              - generic [ref=e1390]: Mbps
+      - listitem [ref=e1391]:
+        - generic [ref=e1392]:
+          - heading "London" [level=2] [ref=e1393]:
+            - link "London":
+              - /url: /london
+          - heading "United Kingdom" [level=3] [ref=e1394]:
+            - link "United Kingdom":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "London for a Digital Nomad" [ref=e1396]
+        - generic [ref=e1397]:
+          - paragraph
+          - generic [ref=e1398]: ⭐️ Overall
+          - generic [ref=e1401]: 💵 Cost
+          - generic [ref=e1405]: 📡 Internet
+          - generic [ref=e1409]: 👍 Liked
+          - generic [ref=e1413]: 👮 Safety
+        - generic [ref=e1417]:
+          - generic [ref=e1418]:
+            - text: 🌥
+            - generic [ref=e1419]:
+              - generic [ref=e1420]:
+                - text: Feels
+                - generic [ref=e1421]: 14°
+              - generic [ref=e1422]: 14°
+            - generic [ref=e1423]:
+              - generic [ref=e1424]: AQI
+              - generic [ref=e1425]: "70"
+            - generic [ref=e1426]: 😷
+          - generic [ref=e1428]: "27"
+          - generic [ref=e1429]:
+            - text: $5,766 / mo
+            - generic [ref=e1430]: for a nomad
+          - generic [ref=e1431]:
+            - img [ref=e1433]
+            - generic [ref=e1435]:
+              - text: "22"
+              - generic [ref=e1436]: Mbps
+      - listitem [ref=e1437]:
+        - generic [ref=e1438]:
+          - heading "Coimbra" [level=2] [ref=e1439]:
+            - link "Coimbra":
+              - /url: /coimbra
+          - heading "Portugal" [level=3] [ref=e1440]:
+            - link "Portugal":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Coimbra for a Digital Nomad" [ref=e1442]
+        - generic [ref=e1443]:
+          - paragraph
+          - generic [ref=e1444]: ⭐️ Overall
+          - generic [ref=e1447]: 💵 Cost
+          - generic [ref=e1451]: 📡 Internet
+          - generic [ref=e1455]: 👍 Liked
+          - generic [ref=e1459]: 👮 Safety
+        - generic [ref=e1463]:
+          - generic [ref=e1464]:
+            - text: 🌥
+            - generic [ref=e1465]:
+              - generic [ref=e1466]:
+                - text: Feels
+                - generic [ref=e1467]: 21°
+              - generic [ref=e1468]: 21°
+          - generic [ref=e1470]: "28"
+          - generic [ref=e1471]:
+            - text: $3,105 / mo
+            - generic [ref=e1472]: for a nomad
+          - generic [ref=e1473]:
+            - img [ref=e1475]
+            - generic [ref=e1477]:
+              - text: "36"
+              - generic [ref=e1478]: Mbps
+      - listitem [ref=e1479]:
+        - generic [ref=e1480]:
+          - heading "Ploiesti" [level=2] [ref=e1481]:
+            - link "Ploiesti":
+              - /url: /ploiesti
+          - heading "Romania" [level=3] [ref=e1482]:
+            - link "Romania":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Ploiesti for a Digital Nomad" [ref=e1484]
+        - generic [ref=e1485]:
+          - paragraph
+          - generic [ref=e1486]: ⭐️ Overall
+          - generic [ref=e1489]: 💵 Cost
+          - generic [ref=e1493]: 📡 Internet
+          - generic [ref=e1497]: 👍 Liked
+          - generic [ref=e1501]: 👮 Safety
+        - generic [ref=e1505]:
+          - generic [ref=e1506]:
+            - text: 🌧
+            - generic [ref=e1507]:
+              - generic [ref=e1508]:
+                - text: Feels
+                - generic [ref=e1509]: 8°
+              - generic [ref=e1510]: 8°
+            - generic [ref=e1511]:
+              - generic [ref=e1512]: AQI
+              - generic [ref=e1513]: "31"
+          - generic [ref=e1515]: "29"
+          - generic [ref=e1516]:
+            - text: $2,115 / mo
+            - generic [ref=e1517]: for a nomad
+          - generic [ref=e1518]:
+            - img [ref=e1520]
+            - generic [ref=e1522]:
+              - text: "33"
+              - generic [ref=e1523]: Mbps
+      - listitem [ref=e1524]:
+        - generic [ref=e1525]:
+          - heading "Porto" [level=2] [ref=e1526]:
+            - link "Porto":
+              - /url: /porto
+          - heading "Portugal" [level=3] [ref=e1527]:
+            - link "Portugal":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Porto for a Digital Nomad" [ref=e1529]
+        - generic [ref=e1530]:
+          - paragraph
+          - generic [ref=e1531]: ⭐️ Overall
+          - generic [ref=e1534]: 💵 Cost
+          - generic [ref=e1538]: 📡 Internet
+          - generic [ref=e1542]: 👍 Liked
+          - generic [ref=e1546]: 👮 Safety
+        - generic [ref=e1550]:
+          - generic [ref=e1551]:
+            - text: 🌫
+            - generic [ref=e1552]:
+              - generic [ref=e1553]:
+                - text: Feels
+                - generic [ref=e1554]: 21°
+              - generic [ref=e1555]: 21°
+            - generic [ref=e1556]:
+              - generic [ref=e1557]: AQI
+              - generic [ref=e1558]: "38"
+          - generic [ref=e1560]: "30"
+          - generic [ref=e1561]:
+            - text: $3,069 / mo
+            - generic [ref=e1562]: for a nomad
+          - generic [ref=e1563]:
+            - img [ref=e1565]
+            - generic [ref=e1567]:
+              - text: "36"
+              - generic [ref=e1568]: Mbps
+      - listitem [ref=e1569]:
+        - generic [ref=e1570]:
+          - heading "Ljubljana" [level=2] [ref=e1571]:
+            - link "Ljubljana":
+              - /url: /ljubljana
+          - heading "Slovenia" [level=3] [ref=e1572]:
+            - link "Slovenia":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Ljubljana for a Digital Nomad" [ref=e1574]
+        - generic [ref=e1575]:
+          - paragraph
+          - generic [ref=e1576]: ⭐️ Overall
+          - generic [ref=e1579]: 💵 Cost
+          - generic [ref=e1583]: 📡 Internet
+          - generic [ref=e1587]: 👍 Liked
+          - generic [ref=e1591]: 👮 Safety
+        - generic [ref=e1595]:
+          - generic [ref=e1596]:
+            - text: ☀️
+            - generic [ref=e1597]:
+              - generic [ref=e1598]:
+                - text: Feels
+                - generic [ref=e1599]: 13°
+              - generic [ref=e1600]: 13°
+            - generic [ref=e1601]:
+              - generic [ref=e1602]: AQI
+              - generic [ref=e1603]: "33"
+          - generic [ref=e1605]: "31"
+          - generic [ref=e1606]:
+            - text: $3,333 / mo
+            - generic [ref=e1607]: for a nomad
+          - generic [ref=e1608]:
+            - img [ref=e1610]
+            - generic [ref=e1612]:
+              - text: "35"
+              - generic [ref=e1613]: Mbps
+      - listitem [ref=e1614]:
+        - generic [ref=e1615]:
+          - heading "Pokhara" [level=2] [ref=e1616]:
+            - link "Pokhara":
+              - /url: /pokhara
+          - heading "Nepal" [level=3] [ref=e1617]:
+            - link "Nepal":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Pokhara for a Digital Nomad" [ref=e1619]
+        - generic [ref=e1620]:
+          - paragraph
+          - generic [ref=e1621]: ⭐️ Overall
+          - generic [ref=e1624]: 💵 Cost
+          - generic [ref=e1628]: 📡 Internet
+          - generic [ref=e1632]: 👍 Liked
+          - generic [ref=e1636]: 👮 Safety
+        - generic [ref=e1640]:
+          - generic [ref=e1641]:
+            - text: 🌫
+            - generic [ref=e1642]:
+              - generic [ref=e1643]:
+                - text: Feels
+                - generic [ref=e1644]: 21°
+              - generic [ref=e1645]: 21°
+            - generic [ref=e1646]:
+              - generic [ref=e1647]: AQI
+              - generic [ref=e1648]: "90"
+            - generic [ref=e1649]: 😷
+          - generic [ref=e1651]: "32"
+          - generic [ref=e1652]:
+            - text: $909 / mo
+            - generic [ref=e1653]: for a nomad
+          - generic [ref=e1654]:
+            - img [ref=e1656]
+            - generic [ref=e1658]:
+              - text: "8"
+              - generic [ref=e1659]: Mbps
+      - listitem [ref=e1660]:
+        - generic [ref=e1661]:
+          - heading "Adana" [level=2] [ref=e1662]:
+            - link "Adana":
+              - /url: /adana
+          - heading "Turkey" [level=3] [ref=e1663]:
+            - link "Turkey":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Adana for a Digital Nomad" [ref=e1665]
+        - generic [ref=e1666]:
+          - paragraph
+          - generic [ref=e1667]: ⭐️ Overall
+          - generic [ref=e1670]: 💵 Cost
+          - generic [ref=e1674]: 📡 Internet
+          - generic [ref=e1678]: 👍 Liked
+          - generic [ref=e1682]: 👮 Safety
+        - generic [ref=e1686]:
+          - generic [ref=e1687]:
+            - text: 🌥
+            - generic [ref=e1688]:
+              - generic [ref=e1689]:
+                - text: Feels
+                - generic [ref=e1690]: 21°
+              - generic [ref=e1691]: 20°
+            - generic [ref=e1692]:
+              - generic [ref=e1693]: AQI
+              - generic [ref=e1694]: "64"
+            - generic [ref=e1695]: 😷
+          - generic [ref=e1697]: "33"
+          - generic [ref=e1698]:
+            - text: $1,355 / mo
+            - generic [ref=e1699]: for a nomad
+          - generic [ref=e1700]:
+            - img [ref=e1702]
+            - generic [ref=e1704]:
+              - text: "11"
+              - generic [ref=e1705]: Mbps
+      - listitem [ref=e1706]:
+        - generic [ref=e1707]:
+          - heading "Curitiba" [level=2] [ref=e1708]:
+            - link "Curitiba":
+              - /url: /curitiba
+          - heading "Brazil" [level=3] [ref=e1709]:
+            - link "Brazil":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Curitiba for a Digital Nomad" [ref=e1711]
+        - generic [ref=e1712]:
+          - paragraph
+          - generic [ref=e1713]: ⭐️ Overall
+          - generic [ref=e1716]: 💵 Cost
+          - generic [ref=e1720]: 📡 Internet
+          - generic [ref=e1724]: 👍 Liked
+          - generic [ref=e1728]: 👮 Safety
+        - generic [ref=e1732]:
+          - generic [ref=e1733]:
+            - text: 🌤
+            - generic [ref=e1734]:
+              - generic [ref=e1735]:
+                - text: Feels
+                - generic [ref=e1736]: 23°
+              - generic [ref=e1737]: 23°
+          - generic [ref=e1739]: "34"
+          - generic [ref=e1740]:
+            - text: $1,500 / mo
+            - generic [ref=e1741]: for a nomad
+          - generic [ref=e1742]:
+            - img [ref=e1744]
+            - generic [ref=e1746]:
+              - text: "16"
+              - generic [ref=e1747]: Mbps
+      - listitem [ref=e1748]:
+        - generic [ref=e1749]:
+          - heading "Ho Chi Minh City" [level=2] [ref=e1750]:
+            - link "Ho Chi Minh City":
+              - /url: /ho-chi-minh-city
+          - heading "Vietnam" [level=3] [ref=e1751]:
+            - link "Vietnam":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Ho Chi Minh City for a Digital Nomad" [ref=e1753]
+        - generic [ref=e1754]:
+          - paragraph
+          - generic [ref=e1755]: ⭐️ Overall
+          - generic [ref=e1758]: 💵 Cost
+          - generic [ref=e1762]: 📡 Internet
+          - generic [ref=e1766]: 👍 Liked
+          - generic [ref=e1770]: 👮 Safety
+        - generic [ref=e1774]:
+          - generic [ref=e1775]:
+            - text: 🌥
+            - generic [ref=e1776]:
+              - generic [ref=e1777]:
+                - text: Feels
+                - generic [ref=e1778]: 42°
+              - generic [ref=e1779]: 33°
+            - generic [ref=e1780]: 🥵
+            - generic [ref=e1781]:
+              - generic [ref=e1782]: AQI
+              - generic [ref=e1783]: "34"
+          - generic [ref=e1785]: "35"
+          - generic [ref=e1786]:
+            - text: $1,046 / mo
+            - generic [ref=e1787]: for a nomad
+          - generic [ref=e1788]:
+            - img [ref=e1790]
+            - generic [ref=e1792]:
+              - text: "12"
+              - generic [ref=e1793]: Mbps
+      - listitem [ref=e1794]:
+        - generic [ref=e1795]:
+          - heading "Bariloche" [level=2] [ref=e1796]:
+            - link "Bariloche":
+              - /url: /bariloche
+          - heading "Argentina" [level=3] [ref=e1797]:
+            - link "Argentina":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Bariloche for a Digital Nomad" [ref=e1799]
+        - generic [ref=e1800]:
+          - paragraph
+          - generic [ref=e1801]: ⭐️ Overall
+          - generic [ref=e1804]: 💵 Cost
+          - generic [ref=e1808]: 📡 Internet
+          - generic [ref=e1812]: 👍 Liked
+          - generic [ref=e1816]: 👮 Safety
+        - generic [ref=e1820]:
+          - generic [ref=e1821]:
+            - text: ☀️
+            - generic [ref=e1822]:
+              - generic [ref=e1823]:
+                - text: Feels
+                - generic [ref=e1824]: 19°
+              - generic [ref=e1825]: 18°
+          - generic [ref=e1827]: "36"
+          - generic [ref=e1828]:
+            - text: $1,883 / mo
+            - generic [ref=e1829]: for a nomad
+          - generic [ref=e1830]:
+            - img [ref=e1832]
+            - generic [ref=e1834]:
+              - text: "9"
+              - generic [ref=e1835]: Mbps
+      - listitem [ref=e1836]:
+        - generic [ref=e1837]:
+          - heading "Naha, Okinawa" [level=2] [ref=e1838]:
+            - link "Naha, Okinawa":
+              - /url: /naha
+          - heading "Japan" [level=3] [ref=e1839]:
+            - link "Japan":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Naha for a Digital Nomad" [ref=e1841]
+        - generic [ref=e1842]:
+          - paragraph
+          - generic [ref=e1843]: ⭐️ Overall
+          - generic [ref=e1846]: 💵 Cost
+          - generic [ref=e1850]: 📡 Internet
+          - generic [ref=e1854]: 👍 Liked
+          - generic [ref=e1858]: 👮 Safety
+        - generic [ref=e1862]:
+          - generic [ref=e1863]:
+            - text: 🌦
+            - generic [ref=e1864]:
+              - generic [ref=e1865]:
+                - text: Feels
+                - generic [ref=e1866]: 25°
+              - generic [ref=e1867]: 25°
+          - generic [ref=e1869]: "37"
+          - generic [ref=e1870]:
+            - text: $2,410 / mo
+            - generic [ref=e1871]: for a nomad
+          - generic [ref=e1872]:
+            - img [ref=e1874]
+            - generic [ref=e1876]:
+              - text: "27"
+              - generic [ref=e1877]: Mbps
+      - listitem [ref=e1878]:
+        - generic [ref=e1879]:
+          - heading "Lisbon" [level=2] [ref=e1880]:
+            - link "Lisbon":
+              - /url: /lisbon
+          - heading "Portugal" [level=3] [ref=e1881]:
+            - link "Portugal":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Lisbon for a Digital Nomad" [ref=e1883]
+        - generic [ref=e1884]:
+          - paragraph
+          - generic [ref=e1885]: ⭐️ Overall
+          - generic [ref=e1888]: 💵 Cost
+          - generic [ref=e1892]: 📡 Internet
+          - generic [ref=e1896]: 👍 Liked
+          - generic [ref=e1900]: 👮 Safety
+        - generic [ref=e1904]:
+          - generic [ref=e1905]:
+            - text: 🌥
+            - generic [ref=e1906]:
+              - generic [ref=e1907]:
+                - text: Feels
+                - generic [ref=e1908]: 20°
+              - generic [ref=e1909]: 19°
+            - generic [ref=e1910]:
+              - generic [ref=e1911]: AQI
+              - generic [ref=e1912]: "24"
+          - generic [ref=e1914]: "38"
+          - generic [ref=e1915]:
+            - text: $4,047 / mo
+            - generic [ref=e1916]: for a nomad
+          - generic [ref=e1917]:
+            - img [ref=e1919]
+            - generic [ref=e1921]:
+              - text: "39"
+              - generic [ref=e1922]: Mbps
+      - listitem [ref=e1923]:
+        - generic [ref=e1924]:
+          - heading "Munich" [level=2] [ref=e1925]:
+            - link "Munich":
+              - /url: /munich
+          - heading "Germany" [level=3] [ref=e1926]:
+            - link "Germany":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Munich for a Digital Nomad" [ref=e1928]
+        - generic [ref=e1929]:
+          - paragraph
+          - generic [ref=e1930]: ⭐️ Overall
+          - generic [ref=e1933]: 💵 Cost
+          - generic [ref=e1937]: 📡 Internet
+          - generic [ref=e1941]: 👍 Liked
+          - generic [ref=e1945]: 👮 Safety
+        - generic [ref=e1949]:
+          - generic [ref=e1950]:
+            - text: 🌤
+            - generic [ref=e1951]:
+              - generic [ref=e1952]:
+                - text: Feels
+                - generic [ref=e1953]: 11°
+              - generic [ref=e1954]: 12°
+            - generic [ref=e1955]:
+              - generic [ref=e1956]: AQI
+              - generic [ref=e1957]: "34"
+          - generic [ref=e1959]: "39"
+          - generic [ref=e1960]:
+            - text: $4,469 / mo
+            - generic [ref=e1961]: for a nomad
+          - generic [ref=e1962]:
+            - img [ref=e1964]
+            - generic [ref=e1966]:
+              - text: "27"
+              - generic [ref=e1967]: Mbps
+      - listitem [ref=e1968]:
+        - generic [ref=e1969]:
+          - heading "Cordoba" [level=2] [ref=e1970]:
+            - link "Cordoba":
+              - /url: /cordoba
+          - heading "Argentina" [level=3] [ref=e1971]:
+            - link "Argentina":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Cordoba for a Digital Nomad" [ref=e1973]
+        - generic [ref=e1974]:
+          - paragraph
+          - generic [ref=e1975]: ⭐️ Overall
+          - generic [ref=e1978]: 💵 Cost
+          - generic [ref=e1982]: 📡 Internet
+          - generic [ref=e1986]: 👍 Liked
+          - generic [ref=e1990]: 👮 Safety
+        - generic [ref=e1994]:
+          - generic [ref=e1995]:
+            - text: 🌥
+            - generic [ref=e1996]:
+              - generic [ref=e1997]:
+                - text: Feels
+                - generic [ref=e1998]: 18°
+              - generic [ref=e1999]: 18°
+          - generic [ref=e2001]: "40"
+          - generic [ref=e2002]:
+            - text: $1,546 / mo
+            - generic [ref=e2003]: for a nomad
+          - generic [ref=e2004]:
+            - img [ref=e2006]
+            - generic [ref=e2008]:
+              - text: "12"
+              - generic [ref=e2009]: Mbps
+      - listitem [ref=e2010]:
+        - generic [ref=e2011]:
+          - heading "Kolkata" [level=2] [ref=e2012]:
+            - link "Kolkata":
+              - /url: /kolkata
+          - heading "India" [level=3] [ref=e2013]:
+            - link "India":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Kolkata for a Digital Nomad" [ref=e2015]
+        - generic [ref=e2016]:
+          - paragraph
+          - generic [ref=e2017]: ⭐️ Overall
+          - generic [ref=e2020]: 💵 Cost
+          - generic [ref=e2024]: 📡 Internet
+          - generic [ref=e2028]: 👍 Liked
+          - generic [ref=e2032]: 👮 Safety
+        - generic [ref=e2036]:
+          - generic [ref=e2037]:
+            - text: 🌫
+            - generic [ref=e2038]:
+              - generic [ref=e2039]:
+                - text: Feels
+                - generic [ref=e2040]: 32°
+              - generic [ref=e2041]: 28°
+            - generic [ref=e2042]: 🥵
+            - generic [ref=e2043]:
+              - generic [ref=e2044]: AQI
+              - generic [ref=e2045]: "75"
+            - generic [ref=e2046]: 😷
+          - generic [ref=e2048]: "41"
+          - generic [ref=e2049]:
+            - text: $1,058 / mo
+            - generic [ref=e2050]: for a nomad
+          - generic [ref=e2051]:
+            - img [ref=e2053]
+            - generic [ref=e2055]:
+              - text: "12"
+              - generic [ref=e2056]: Mbps
+      - listitem [ref=e2057]:
+        - generic [ref=e2058]:
+          - heading "Mumbai" [level=2] [ref=e2059]:
+            - link "Mumbai":
+              - /url: /mumbai
+          - heading "India" [level=3] [ref=e2060]:
+            - link "India":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Mumbai for a Digital Nomad" [ref=e2062]
+        - generic [ref=e2063]:
+          - paragraph
+          - generic [ref=e2064]: ⭐️ Overall
+          - generic [ref=e2067]: 💵 Cost
+          - generic [ref=e2071]: 📡 Internet
+          - generic [ref=e2075]: 👍 Liked
+          - generic [ref=e2079]: 👮 Safety
+        - generic [ref=e2083]:
+          - generic [ref=e2084]:
+            - text: 🌦
+            - generic [ref=e2085]:
+              - generic [ref=e2086]:
+                - text: Feels
+                - generic [ref=e2087]: 37°
+              - generic [ref=e2088]: 31°
+            - generic [ref=e2089]: 🥵
+            - generic [ref=e2090]:
+              - generic [ref=e2091]: AQI
+              - generic [ref=e2092]: "104"
+            - generic [ref=e2093]: 😷
+          - generic [ref=e2095]: "42"
+          - generic [ref=e2096]:
+            - text: $1,289 / mo
+            - generic [ref=e2097]: for a nomad
+          - generic [ref=e2098]:
+            - img [ref=e2100]
+            - generic [ref=e2102]:
+              - text: "12"
+              - generic [ref=e2103]: Mbps
+      - listitem [ref=e2104]:
+        - generic [ref=e2105]:
+          - heading "Istanbul" [level=2] [ref=e2106]:
+            - link "Istanbul":
+              - /url: /istanbul
+          - heading "Turkey" [level=3] [ref=e2107]:
+            - link "Turkey":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Istanbul for a Digital Nomad" [ref=e2109]
+        - generic [ref=e2110]:
+          - paragraph
+          - generic [ref=e2111]: ⭐️ Overall
+          - generic [ref=e2114]: 💵 Cost
+          - generic [ref=e2118]: 📡 Internet
+          - generic [ref=e2122]: 👍 Liked
+          - generic [ref=e2126]: 👮 Safety
+        - generic [ref=e2130]:
+          - generic [ref=e2131]:
+            - text: 🌥
+            - generic [ref=e2132]:
+              - generic [ref=e2133]:
+                - text: Feels
+                - generic [ref=e2134]: 9°
+              - generic [ref=e2135]: 10°
+            - generic [ref=e2136]:
+              - generic [ref=e2137]: AQI
+              - generic [ref=e2138]: "76"
+            - generic [ref=e2139]: 😷
+          - generic [ref=e2141]: "43"
+          - generic [ref=e2142]:
+            - text: $1,686 / mo
+            - generic [ref=e2143]: for a nomad
+          - generic [ref=e2144]:
+            - img [ref=e2146]
+            - generic [ref=e2148]:
+              - text: "10"
+              - generic [ref=e2149]: Mbps
+      - listitem [ref=e2150]:
+        - generic [ref=e2151]:
+          - heading "Montevideo" [level=2] [ref=e2152]:
+            - link "Montevideo":
+              - /url: /montevideo
+          - heading "Uruguay" [level=3] [ref=e2153]:
+            - link "Uruguay":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Montevideo for a Digital Nomad" [ref=e2155]
+        - generic [ref=e2156]:
+          - paragraph
+          - generic [ref=e2157]: ⭐️ Overall
+          - generic [ref=e2160]: 💵 Cost
+          - generic [ref=e2164]: 📡 Internet
+          - generic [ref=e2168]: 👍 Liked
+          - generic [ref=e2172]: 👮 Safety
+        - generic [ref=e2176]:
+          - generic [ref=e2177]:
+            - text: 🌦
+            - generic [ref=e2178]:
+              - generic [ref=e2179]:
+                - text: Feels
+                - generic [ref=e2180]: 20°
+              - generic [ref=e2181]: 20°
+          - generic [ref=e2183]: "44"
+          - generic [ref=e2184]:
+            - text: $2,845 / mo
+            - generic [ref=e2185]: for a nomad
+          - generic [ref=e2186]:
+            - img [ref=e2188]
+            - generic [ref=e2190]:
+              - text: "17"
+              - generic [ref=e2191]: Mbps
+      - listitem [ref=e2192]:
+        - generic [ref=e2193]:
+          - heading "São Paulo" [level=2] [ref=e2194]:
+            - link "São Paulo":
+              - /url: /sao-paulo
+          - heading "Brazil" [level=3] [ref=e2195]:
+            - link "Brazil":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "São Paulo for a Digital Nomad" [ref=e2197]
+        - generic [ref=e2198]:
+          - paragraph
+          - generic [ref=e2199]: ⭐️ Overall
+          - generic [ref=e2202]: 💵 Cost
+          - generic [ref=e2206]: 📡 Internet
+          - generic [ref=e2210]: 👍 Liked
+          - generic [ref=e2214]: 👮 Safety
+        - generic [ref=e2218]:
+          - generic [ref=e2219]:
+            - text: 🌥
+            - generic [ref=e2220]:
+              - generic [ref=e2221]:
+                - text: Feels
+                - generic [ref=e2222]: 24°
+              - generic [ref=e2223]: 24°
+            - generic [ref=e2224]:
+              - generic [ref=e2225]: AQI
+              - generic [ref=e2226]: "76"
+            - generic [ref=e2227]: 😷
+          - generic [ref=e2229]: "45"
+          - generic [ref=e2230]:
+            - text: $2,009 / mo
+            - generic [ref=e2231]: for a nomad
+          - generic [ref=e2232]:
+            - img [ref=e2234]
+            - generic [ref=e2236]:
+              - text: "17"
+              - generic [ref=e2237]: Mbps
+      - listitem [ref=e2238]:
+        - generic [ref=e2239]:
+          - heading "Madeira" [level=2] [ref=e2240]:
+            - link "Madeira":
+              - /url: /madeira
+          - heading "Portugal" [level=3] [ref=e2241]:
+            - link "Portugal":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Madeira for a Digital Nomad" [ref=e2243]
+        - generic [ref=e2244]:
+          - paragraph
+          - generic [ref=e2245]: ⭐️ Overall
+          - generic [ref=e2248]: 💵 Cost
+          - generic [ref=e2252]: 📡 Internet
+          - generic [ref=e2256]: 👍 Liked
+          - generic [ref=e2260]: 👮 Safety
+        - generic [ref=e2264]:
+          - generic [ref=e2265]:
+            - text: 🌥
+            - generic [ref=e2266]:
+              - generic [ref=e2267]:
+                - text: Feels
+                - generic [ref=e2268]: 17°
+              - generic [ref=e2269]: 17°
+          - generic [ref=e2271]: "46"
+          - generic [ref=e2272]:
+            - text: $2,742 / mo
+            - generic [ref=e2273]: for a nomad
+          - generic [ref=e2274]:
+            - img [ref=e2276]
+            - generic [ref=e2278]:
+              - text: "40"
+              - generic [ref=e2279]: Mbps
+      - listitem [ref=e2280]:
+        - generic [ref=e2281]:
+          - heading "Sofia" [level=2] [ref=e2282]:
+            - link "Sofia":
+              - /url: /sofia
+          - heading "Bulgaria" [level=3] [ref=e2283]:
+            - link "Bulgaria":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Sofia for a Digital Nomad" [ref=e2285]
+        - generic [ref=e2286]:
+          - paragraph
+          - generic [ref=e2287]: ⭐️ Overall
+          - generic [ref=e2290]: 💵 Cost
+          - generic [ref=e2294]: 📡 Internet
+          - generic [ref=e2298]: 👍 Liked
+          - generic [ref=e2302]: 👮 Safety
+        - generic [ref=e2306]:
+          - generic [ref=e2307]:
+            - text: 🌥
+            - generic [ref=e2308]:
+              - generic [ref=e2309]:
+                - text: Feels
+                - generic [ref=e2310]: 9°
+              - generic [ref=e2311]: 9°
+            - generic [ref=e2312]:
+              - generic [ref=e2313]: AQI
+              - generic [ref=e2314]: "46"
+          - generic [ref=e2316]: "47"
+          - generic [ref=e2317]:
+            - text: $2,536 / mo
+            - generic [ref=e2318]: for a nomad
+          - generic [ref=e2319]:
+            - img [ref=e2321]
+            - generic [ref=e2323]:
+              - text: "23"
+              - generic [ref=e2324]: Mbps
+      - listitem [ref=e2325]:
+        - generic [ref=e2326]:
+          - heading "Warsaw" [level=2] [ref=e2327]:
+            - link "Warsaw":
+              - /url: /warsaw
+          - heading "Poland" [level=3] [ref=e2328]:
+            - link "Poland":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Warsaw for a Digital Nomad" [ref=e2330]
+        - generic [ref=e2331]:
+          - paragraph
+          - generic [ref=e2332]: ⭐️ Overall
+          - generic [ref=e2335]: 💵 Cost
+          - generic [ref=e2339]: 📡 Internet
+          - generic [ref=e2343]: 👍 Liked
+          - generic [ref=e2347]: 👮 Safety
+        - generic [ref=e2351]:
+          - generic [ref=e2352]:
+            - text: 🌥
+            - generic [ref=e2353]:
+              - generic [ref=e2354]:
+                - text: Feels
+                - generic [ref=e2355]: 3°
+              - generic [ref=e2356]: 5°
+            - generic [ref=e2357]:
+              - generic [ref=e2358]: AQI
+              - generic [ref=e2359]: "38"
+          - generic [ref=e2361]: "48"
+          - generic [ref=e2362]:
+            - text: $3,188 / mo
+            - generic [ref=e2363]: for a nomad
+          - generic [ref=e2364]:
+            - img [ref=e2366]
+            - generic [ref=e2368]:
+              - text: "19"
+              - generic [ref=e2369]: Mbps
+      - listitem [ref=e2370]:
+        - generic [ref=e2371]:
+          - heading "Rio de Janeiro" [level=2] [ref=e2372]:
+            - link "Rio de Janeiro":
+              - /url: /rio-de-janeiro
+          - heading "Brazil" [level=3] [ref=e2373]:
+            - link "Brazil":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Rio de Janeiro for a Digital Nomad" [ref=e2375]
+        - generic [ref=e2376]:
+          - paragraph
+          - generic [ref=e2377]: ⭐️ Overall
+          - generic [ref=e2380]: 💵 Cost
+          - generic [ref=e2384]: 📡 Internet
+          - generic [ref=e2388]: 👍 Liked
+          - generic [ref=e2392]: 👮 Safety
+        - generic [ref=e2396]:
+          - generic [ref=e2397]:
+            - text: 🌥
+            - generic [ref=e2398]:
+              - generic [ref=e2399]:
+                - text: Feels
+                - generic [ref=e2400]: 37°
+              - generic [ref=e2401]: 30°
+            - generic [ref=e2402]: 🥵
+          - generic [ref=e2404]: "49"
+          - generic [ref=e2405]:
+            - text: $2,434 / mo
+            - generic [ref=e2406]: for a nomad
+          - generic [ref=e2407]:
+            - img [ref=e2409]
+            - generic [ref=e2411]:
+              - text: "15"
+              - generic [ref=e2412]: Mbps
+      - listitem [ref=e2413]:
+        - generic [ref=e2414]:
+          - heading "Portimão" [level=2] [ref=e2415]:
+            - link "Portimão":
+              - /url: /portimao
+          - heading "Portugal" [level=3] [ref=e2416]:
+            - link "Portugal":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Portimão for a Digital Nomad" [ref=e2418]
+        - generic [ref=e2419]:
+          - paragraph
+          - generic [ref=e2420]: ⭐️ Overall
+          - generic [ref=e2423]: 💵 Cost
+          - generic [ref=e2427]: 📡 Internet
+          - generic [ref=e2431]: 👍 Liked
+          - generic [ref=e2435]: 👮 Safety
+        - generic [ref=e2439]:
+          - generic [ref=e2440]:
+            - text: 🌧
+            - generic [ref=e2441]:
+              - generic [ref=e2442]:
+                - text: Feels
+                - generic [ref=e2443]: 17°
+              - generic [ref=e2444]: 16°
+          - generic [ref=e2446]: "50"
+          - generic [ref=e2447]:
+            - text: $2,415 / mo
+            - generic [ref=e2448]: for a nomad
+          - generic [ref=e2449]:
+            - img [ref=e2451]
+            - generic [ref=e2453]:
+              - text: "38"
+              - generic [ref=e2454]: Mbps
+      - listitem [ref=e2455]:
+        - generic [ref=e2456]:
+          - heading "Rijeka" [level=2] [ref=e2457]:
+            - link "Rijeka":
+              - /url: /rijeka
+          - heading "Croatia" [level=3] [ref=e2458]:
+            - link "Croatia":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Rijeka for a Digital Nomad" [ref=e2460]
+        - generic [ref=e2461]:
+          - paragraph
+          - generic [ref=e2462]: ⭐️ Overall
+          - generic [ref=e2465]: 💵 Cost
+          - generic [ref=e2469]: 📡 Internet
+          - generic [ref=e2473]: 👍 Liked
+          - generic [ref=e2477]: 👮 Safety
+        - generic [ref=e2481]:
+          - generic [ref=e2482]:
+            - text: 🌥
+            - generic [ref=e2483]:
+              - generic [ref=e2484]:
+                - text: Feels
+                - generic [ref=e2485]: 17°
+              - generic [ref=e2486]: 16°
+            - generic [ref=e2487]:
+              - generic [ref=e2488]: AQI
+              - generic [ref=e2489]: "43"
+          - generic [ref=e2491]: "51"
+          - generic [ref=e2492]:
+            - text: $1,832 / mo
+            - generic [ref=e2493]: for a nomad
+          - generic [ref=e2494]:
+            - img [ref=e2496]
+            - generic [ref=e2498]:
+              - text: "15"
+              - generic [ref=e2499]: Mbps
+      - listitem [ref=e2500]:
+        - generic [ref=e2501]:
+          - heading "Chiang Mai" [level=2] [ref=e2502]:
+            - link "Chiang Mai":
+              - /url: /chiang-mai
+          - heading "Thailand" [level=3] [ref=e2503]:
+            - link "Thailand":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Chiang Mai for a Digital Nomad" [ref=e2505]
+        - generic [ref=e2506]:
+          - paragraph
+          - generic [ref=e2507]: ⭐️ Overall
+          - generic [ref=e2510]: 💵 Cost
+          - generic [ref=e2514]: 📡 Internet
+          - generic [ref=e2518]: 👍 Liked
+          - generic [ref=e2522]: 👮 Safety
+        - generic [ref=e2526]:
+          - generic [ref=e2527]:
+            - text: 🌤
+            - generic [ref=e2528]:
+              - generic [ref=e2529]:
+                - text: Feels
+                - generic [ref=e2530]: 41°
+              - generic [ref=e2531]: 35°
+            - generic [ref=e2532]: 🥵
+            - generic [ref=e2533]:
+              - generic [ref=e2534]: AQI
+              - generic [ref=e2535]: "153"
+            - generic [ref=e2536]: 😷
+          - generic [ref=e2538]: "52"
+          - generic [ref=e2539]:
+            - text: $1,251 / mo
+            - generic [ref=e2540]: for a nomad
+          - generic [ref=e2541]:
+            - img [ref=e2543]
+            - generic [ref=e2545]:
+              - text: "20"
+              - generic [ref=e2546]: Mbps
+      - listitem [ref=e2547]:
+        - generic [ref=e2548]:
+          - heading "Durban" [level=2] [ref=e2549]:
+            - link "Durban":
+              - /url: /durban
+          - heading "South Africa" [level=3] [ref=e2550]:
+            - link "South Africa":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Durban for a Digital Nomad" [ref=e2552]
+        - generic [ref=e2553]:
+          - paragraph
+          - generic [ref=e2554]: ⭐️ Overall
+          - generic [ref=e2557]: 💵 Cost
+          - generic [ref=e2561]: 📡 Internet
+          - generic [ref=e2565]: 👍 Liked
+          - generic [ref=e2569]: 👮 Safety
+        - generic [ref=e2573]:
+          - generic [ref=e2574]:
+            - text: ☀️
+            - generic [ref=e2575]:
+              - generic [ref=e2576]:
+                - text: Feels
+                - generic [ref=e2577]: 29°
+              - generic [ref=e2578]: 26°
+            - generic [ref=e2579]: 🥵
+            - generic [ref=e2580]:
+              - generic [ref=e2581]: AQI
+              - generic [ref=e2582]: "1"
+          - generic [ref=e2584]: "53"
+          - generic [ref=e2585]:
+            - text: $2,328 / mo
+            - generic [ref=e2586]: for a nomad
+          - generic [ref=e2587]:
+            - img [ref=e2589]
+            - generic [ref=e2591]:
+              - text: "9"
+              - generic [ref=e2592]: Mbps
+      - listitem [ref=e2593]:
+        - generic [ref=e2594]:
+          - heading "Penang" [level=2] [ref=e2595]:
+            - link "Penang":
+              - /url: /penang
+          - heading "Malaysia" [level=3] [ref=e2596]:
+            - link "Malaysia":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Penang for a Digital Nomad" [ref=e2598]
+        - generic [ref=e2599]:
+          - paragraph
+          - generic [ref=e2600]: ⭐️ Overall
+          - generic [ref=e2603]: 💵 Cost
+          - generic [ref=e2607]: 📡 Internet
+          - generic [ref=e2611]: 👍 Liked
+          - generic [ref=e2615]: 👮 Safety
+        - generic [ref=e2619]:
+          - generic [ref=e2620]:
+            - text: 🌦
+            - generic [ref=e2621]:
+              - generic [ref=e2622]:
+                - text: Feels
+                - generic [ref=e2623]: 37°
+              - generic [ref=e2624]: 30°
+            - generic [ref=e2625]: 🥵
+          - generic [ref=e2627]: "54"
+          - generic [ref=e2628]:
+            - text: $1,168 / mo
+            - generic [ref=e2629]: for a nomad
+          - generic [ref=e2630]:
+            - img [ref=e2632]
+            - generic [ref=e2634]:
+              - text: "18"
+              - generic [ref=e2635]: Mbps
+      - listitem [ref=e2636]:
+        - generic [ref=e2637]:
+          - heading "Chicago, IL" [level=2] [ref=e2638]:
+            - link "Chicago, IL":
+              - /url: /chicago
+          - heading "United States" [level=3] [ref=e2639]:
+            - link "United States":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Chicago for a Digital Nomad" [ref=e2641]
+        - generic [ref=e2642]:
+          - paragraph
+          - generic [ref=e2643]: ⭐️ Overall
+          - generic [ref=e2646]: 💵 Cost
+          - generic [ref=e2650]: 📡 Internet
+          - generic [ref=e2654]: 👍 Liked
+          - generic [ref=e2658]: 👮 Safety
+        - generic [ref=e2662]:
+          - generic [ref=e2663]:
+            - text: 🌥
+            - generic [ref=e2664]:
+              - generic [ref=e2665]:
+                - text: Feels
+                - generic [ref=e2666]: 16°
+              - generic [ref=e2667]: 16°
+            - generic [ref=e2668]:
+              - generic [ref=e2669]: AQI
+              - generic [ref=e2670]: "43"
+          - generic [ref=e2672]: "55"
+          - generic [ref=e2673]:
+            - text: $5,544 / mo
+            - generic [ref=e2674]: for a nomad
+          - generic [ref=e2675]:
+            - img [ref=e2677]
+            - generic [ref=e2679]:
+              - text: "76"
+              - generic [ref=e2680]: Mbps
+      - listitem [ref=e2681]:
+        - generic [ref=e2682]:
+          - heading "Chennai" [level=2] [ref=e2683]:
+            - link "Chennai":
+              - /url: /chennai
+          - heading "India" [level=3] [ref=e2684]:
+            - link "India":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Chennai for a Digital Nomad" [ref=e2686]
+        - generic [ref=e2687]:
+          - paragraph
+          - generic [ref=e2688]: ⭐️ Overall
+          - generic [ref=e2691]: 💵 Cost
+          - generic [ref=e2695]: 📡 Internet
+          - generic [ref=e2699]: 👍 Liked
+          - generic [ref=e2703]: 👮 Safety
+        - generic [ref=e2707]:
+          - generic [ref=e2708]:
+            - text: 🌫
+            - generic [ref=e2709]:
+              - generic [ref=e2710]:
+                - text: Feels
+                - generic [ref=e2711]: 47°
+              - generic [ref=e2712]: 34°
+            - generic [ref=e2713]: 🥵
+            - generic [ref=e2714]:
+              - generic [ref=e2715]: AQI
+              - generic [ref=e2716]: "65"
+            - generic [ref=e2717]: 😷
+          - generic [ref=e2719]: "56"
+          - generic [ref=e2720]:
+            - text: $1,242 / mo
+            - generic [ref=e2721]: for a nomad
+          - generic [ref=e2722]:
+            - img [ref=e2724]
+            - generic [ref=e2726]:
+              - text: "12"
+              - generic [ref=e2727]: Mbps
+      - listitem [ref=e2728]:
+        - generic [ref=e2729]:
+          - heading "Ubud, Bali" [level=2] [ref=e2730]:
+            - link "Ubud, Bali":
+              - /url: /ubud
+          - heading "Indonesia" [level=3] [ref=e2731]:
+            - link "Indonesia":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Ubud for a Digital Nomad" [ref=e2733]
+        - generic [ref=e2734]:
+          - paragraph
+          - generic [ref=e2735]: ⭐️ Overall
+          - generic [ref=e2738]: 💵 Cost
+          - generic [ref=e2742]: 📡 Internet
+          - generic [ref=e2746]: 👍 Liked
+          - generic [ref=e2750]: 👮 Safety
+        - generic [ref=e2754]:
+          - generic [ref=e2755]:
+            - text: 🌥
+            - generic [ref=e2756]:
+              - generic [ref=e2757]:
+                - text: Feels
+                - generic [ref=e2758]: 38°
+              - generic [ref=e2759]: 30°
+            - generic [ref=e2760]: 🥵
+            - generic [ref=e2761]:
+              - generic [ref=e2762]: AQI
+              - generic [ref=e2763]: "177"
+            - generic [ref=e2764]: 😷
+          - generic [ref=e2766]: "57"
+          - generic [ref=e2767]:
+            - text: $2,086 / mo
+            - generic [ref=e2768]: for a nomad
+          - generic [ref=e2769]:
+            - img [ref=e2771]
+            - generic [ref=e2773]:
+              - text: "14"
+              - generic [ref=e2774]: Mbps
+      - listitem [ref=e2775]:
+        - generic [ref=e2776]:
+          - heading "Weligama" [level=2] [ref=e2777]:
+            - link "Weligama":
+              - /url: /weligama
+          - heading "Sri Lanka" [level=3] [ref=e2778]:
+            - link "Sri Lanka":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Weligama for a Digital Nomad" [ref=e2780]
+        - generic [ref=e2781]:
+          - paragraph
+          - generic [ref=e2782]: ⭐️ Overall
+          - generic [ref=e2785]: 💵 Cost
+          - generic [ref=e2789]: 📡 Internet
+          - generic [ref=e2793]: 👍 Liked
+          - generic [ref=e2797]: 👮 Safety
+        - generic [ref=e2801]:
+          - generic [ref=e2802]:
+            - text: 🌩
+            - generic [ref=e2803]:
+              - generic [ref=e2804]:
+                - text: Feels
+                - generic [ref=e2805]: 37°
+              - generic [ref=e2806]: 30°
+            - generic [ref=e2807]: 🥵
+          - generic [ref=e2809]: "58"
+          - generic [ref=e2810]:
+            - text: $676 / mo
+            - generic [ref=e2811]: for a nomad
+          - generic [ref=e2812]:
+            - img [ref=e2814]
+            - generic [ref=e2816]:
+              - text: "21"
+              - generic [ref=e2817]: Mbps
+      - listitem [ref=e2818]:
+        - generic [ref=e2819]:
+          - heading "Ogden, UT" [level=2] [ref=e2820]:
+            - link "Ogden, UT":
+              - /url: /ogden
+          - heading "United States" [level=3] [ref=e2821]:
+            - link "United States":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Ogden for a Digital Nomad" [ref=e2823]
+        - generic [ref=e2824]:
+          - paragraph
+          - generic [ref=e2825]: ⭐️ Overall
+          - generic [ref=e2828]: 💵 Cost
+          - generic [ref=e2832]: 📡 Internet
+          - generic [ref=e2836]: 👍 Liked
+          - generic [ref=e2840]: 👮 Safety
+        - generic [ref=e2844]:
+          - generic [ref=e2845]:
+            - text: ☀️
+            - generic [ref=e2846]:
+              - generic [ref=e2847]:
+                - text: Feels
+                - generic [ref=e2848]: 20°
+              - generic [ref=e2849]: 19°
+          - generic [ref=e2851]: "59"
+          - generic [ref=e2852]:
+            - text: $2,820 / mo
+            - generic [ref=e2853]: for a nomad
+          - generic [ref=e2854]:
+            - img [ref=e2856]
+            - generic [ref=e2858]:
+              - text: "123"
+              - generic [ref=e2859]: Mbps
+      - listitem [ref=e2860]:
+        - generic [ref=e2861]:
+          - heading "Nis" [level=2] [ref=e2862]:
+            - link "Nis":
+              - /url: /nis
+          - heading "Serbia" [level=3] [ref=e2863]:
+            - link "Serbia":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Nis for a Digital Nomad" [ref=e2865]
+        - generic [ref=e2866]:
+          - paragraph
+          - generic [ref=e2867]: ⭐️ Overall
+          - generic [ref=e2870]: 💵 Cost
+          - generic [ref=e2874]: 📡 Internet
+          - generic [ref=e2878]: 👍 Liked
+          - generic [ref=e2882]: 👮 Safety
+        - generic [ref=e2886]:
+          - generic [ref=e2887]:
+            - text: ☀️
+            - generic [ref=e2888]:
+              - generic [ref=e2889]:
+                - text: Feels
+                - generic [ref=e2890]: 10°
+              - generic [ref=e2891]: 10°
+            - generic [ref=e2892]:
+              - generic [ref=e2893]: AQI
+              - generic [ref=e2894]: "106"
+            - generic [ref=e2895]: 😷
+          - generic [ref=e2897]: "60"
+          - generic [ref=e2898]:
+            - text: $1,745 / mo
+            - generic [ref=e2899]: for a nomad
+          - generic [ref=e2900]:
+            - img [ref=e2902]
+            - generic [ref=e2904]:
+              - text: "52"
+              - generic [ref=e2905]: Mbps
+      - listitem [ref=e2906]:
+        - generic [ref=e2907]:
+          - heading "Bucharest" [level=2] [ref=e2908]:
+            - link "Bucharest":
+              - /url: /bucharest
+          - heading "Romania" [level=3] [ref=e2909]:
+            - link "Romania":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Bucharest for a Digital Nomad" [ref=e2911]
+        - generic [ref=e2912]:
+          - paragraph
+          - generic [ref=e2913]: ⭐️ Overall
+          - generic [ref=e2916]: 💵 Cost
+          - generic [ref=e2920]: 📡 Internet
+          - generic [ref=e2924]: 👍 Liked
+          - generic [ref=e2928]: 👮 Safety
+        - generic [ref=e2932]:
+          - generic [ref=e2933]:
+            - text: 🌥
+            - generic [ref=e2934]:
+              - generic [ref=e2935]:
+                - text: Feels
+                - generic [ref=e2936]: 9°
+              - generic [ref=e2937]: 9°
+            - generic [ref=e2938]:
+              - generic [ref=e2939]: AQI
+              - generic [ref=e2940]: "29"
+          - generic [ref=e2942]: "61"
+          - generic [ref=e2943]:
+            - text: $2,326 / mo
+            - generic [ref=e2944]: for a nomad
+          - generic [ref=e2945]:
+            - img [ref=e2947]
+            - generic [ref=e2949]:
+              - text: "52"
+              - generic [ref=e2950]: Mbps
+      - listitem [ref=e2951]:
+        - generic [ref=e2952]:
+          - heading "Bengaluru" [level=2] [ref=e2953]:
+            - link "Bengaluru":
+              - /url: /bengaluru
+          - heading "India" [level=3] [ref=e2954]:
+            - link "India":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Bengaluru for a Digital Nomad" [ref=e2956]
+        - generic [ref=e2957]:
+          - paragraph
+          - generic [ref=e2958]: ⭐️ Overall
+          - generic [ref=e2961]: 💵 Cost
+          - generic [ref=e2965]: 📡 Internet
+          - generic [ref=e2969]: 👍 Liked
+          - generic [ref=e2973]: 👮 Safety
+        - generic [ref=e2977]:
+          - generic [ref=e2978]:
+            - text: 🌤
+            - generic [ref=e2979]:
+              - generic [ref=e2980]:
+                - text: Feels
+                - generic [ref=e2981]: 36°
+              - generic [ref=e2982]: 32°
+            - generic [ref=e2983]: 🥵
+          - generic [ref=e2985]: "62"
+          - generic [ref=e2986]:
+            - text: $1,109 / mo
+            - generic [ref=e2987]: for a nomad
+          - generic [ref=e2988]:
+            - img [ref=e2990]
+            - generic [ref=e2992]:
+              - text: "16"
+              - generic [ref=e2993]: Mbps
+      - listitem [ref=e2994]:
+        - generic [ref=e2995]:
+          - heading "Christchurch" [level=2] [ref=e2996]:
+            - link "Christchurch":
+              - /url: /christchurch
+          - heading "New Zealand" [level=3] [ref=e2997]:
+            - link "New Zealand":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Christchurch for a Digital Nomad" [ref=e2999]
+        - generic [ref=e3000]:
+          - paragraph
+          - generic [ref=e3001]: ⭐️ Overall
+          - generic [ref=e3004]: 💵 Cost
+          - generic [ref=e3008]: 📡 Internet
+          - generic [ref=e3012]: 👍 Liked
+          - generic [ref=e3016]: 👮 Safety
+        - generic [ref=e3020]:
+          - generic [ref=e3021]:
+            - text: ☀️
+            - generic [ref=e3022]:
+              - generic [ref=e3023]:
+                - text: Feels
+                - generic [ref=e3024]: 19°
+              - generic [ref=e3025]: 19°
+            - generic [ref=e3026]:
+              - generic [ref=e3027]: AQI
+              - generic [ref=e3028]: "13"
+          - generic [ref=e3030]: "63"
+          - generic [ref=e3031]:
+            - text: $3,447 / mo
+            - generic [ref=e3032]: for a nomad
+          - generic [ref=e3033]:
+            - img [ref=e3035]
+            - generic [ref=e3037]:
+              - text: "28"
+              - generic [ref=e3038]: Mbps
+      - listitem [ref=e3039]:
+        - generic [ref=e3040]:
+          - heading "Austin, TX" [level=2] [ref=e3041]:
+            - link "Austin, TX":
+              - /url: /austin
+          - heading "United States" [level=3] [ref=e3042]:
+            - link "United States":
+              - /url: "/country/{country-slug}"
+        - text: "{badge}"
+        - img "Austin for a Digital Nomad" [ref=e3044]
+        - generic [ref=e3045]:
+          - paragraph
+          - generic [ref=e3046]: ⭐️ Overall
+          - generic [ref=e3049]: 💵 Cost
+          - generic [ref=e3053]: 📡 Internet
+          - generic [ref=e3057]: 👍 Liked
+          - generic [ref=e3061]: 👮 Safety
+        - generic [ref=e3065]:
+          - generic [ref=e3066]:
+            - text: ☀️
+            - generic [ref=e3067]:
+              - generic [ref=e3068]:
+                - text: Feels
+                - generic [ref=e3069]: 25°
+              - generic [ref=e3070]: 25°
+          - generic [ref=e3072]: "64"
+          - generic [ref=e3073]:
+            - text: $3,774 / mo
+            - generic [ref=e3074]: for a nomad
+          - generic [ref=e3075]:
+            - img [ref=e3077]
+            - generic [ref=e3079]:
+              - text: "99"
+              - generic [ref=e3080]: Mbps
+  - generic [ref=e3081] [cursor=pointer]:
+    - generic [ref=e3082]: USD ─ $
+    - generic [ref=e3083]: °C
+    - generic [ref=e3084]: Nomad cost
+  - text: Popular ✨ Popular ✨
+  - generic [ref=e3085]:
+    - text: 🌍 Join a community of remote workers living around the world
+    - link "Join Nomads.com" [ref=e3087] [cursor=pointer]:
+      - /url: /?join=nomads
+    - generic [ref=e3088] [cursor=pointer]: ×
+  - generic: c12ms
+  - iframe [ref=e3091]:
+    - generic [ref=f39e2]:
+      - generic [ref=f39e6]:
+        - text: "ERROR for site owner:"
+        - text: Invalid domain for site key
+      - generic [ref=f39e7]:
+        - generic [ref=f39e10]: reCAPTCHA
+        - generic [ref=f39e11]:
+          - link "Privacy" [ref=f39e12] [cursor=pointer]:
+            - /url: https://www.google.com/intl/en/policies/privacy/
+          - text: "-"
+          - link "Terms" [ref=f39e13] [cursor=pointer]:
+            - /url: https://www.google.com/intl/en/policies/terms/
